@@ -9,7 +9,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
@@ -20,10 +20,18 @@ jobs:
       - name: List files
         run: ls -R | head -50
 
-      - name: Run data probe
-        run: python scripts/data_probe.py
+      - name: Probe ETF data (Eastmoney)
+        timeout-minutes: 6
+        continue-on-error: true
+        run: python -u scripts/data_probe.py etf
+
+      - name: Probe FX and gold data (Dukascopy)
+        timeout-minutes: 12
+        continue-on-error: true
+        run: python -u scripts/data_probe.py duka
 
       - name: Commit summary only
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
