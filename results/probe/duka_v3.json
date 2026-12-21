@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-21T10:34:50.186458+00:00",
+  "run_at_utc": "2026-12-21T10:58:16.712003+00:00",
   "diagnostics": [
     {
       "symbol": "EURUSD",
@@ -473,7 +473,7 @@
       "symbol": "EURGBP",
       "years": {
         "2016": "have",
-        "2017": "missing",
+        "2017": "have",
         "2018": "have",
         "2019": "have",
         "2020": "have",
@@ -483,34 +483,34 @@
         "2024": "have",
         "2025": "have"
       },
-      "years_have": 9,
+      "years_have": 10,
       "divisor": 100000.0,
       "order": "ocLh",
       "check(plausible,envelope)": [
         true,
         1.0
       ],
-      "bars": 3288,
+      "bars": 3653,
       "invalid_ohlc": 0,
       "dup_start": 0,
       "start_hour_utc_counts": {
-        "0": 3288
+        "0": 3653
       },
       "start_weekday_counts(0=Mon)": {
-        "0": 470,
-        "1": 470,
-        "2": 470,
-        "3": 469,
-        "4": 470,
-        "5": 470,
-        "6": 469
+        "0": 522,
+        "1": 522,
+        "2": 522,
+        "3": 521,
+        "4": 522,
+        "5": 522,
+        "6": 522
       },
-      "weekend_like_bars": 939,
-      "weekend_zero_range": 471,
-      "weekend_avg_range": 0.000847997870074548,
-      "weekday_avg_range": 0.005601340996168584,
-      "weekend_avg_volume": 3423.2268975555453,
-      "weekday_avg_volume": 141455.84036892778,
+      "weekend_like_bars": 1044,
+      "weekend_zero_range": 524,
+      "weekend_avg_range": 0.0008506417624521082,
+      "weekday_avg_range": 0.005696918359524724,
+      "weekend_avg_volume": 3464.895696395202,
+      "weekday_avg_volume": 142520.07820818934,
       "first8": [
         [
           0,
@@ -591,43 +591,43 @@
       "years": {
         "2016": "have",
         "2017": "have",
-        "2018": "missing",
-        "2019": "missing",
+        "2018": "have",
+        "2019": "have",
         "2020": "have",
         "2021": "have",
-        "2022": "missing",
+        "2022": "have",
         "2023": "have",
         "2024": "have",
         "2025": "have"
       },
-      "years_have": 7,
+      "years_have": 10,
       "divisor": 1000.0,
       "order": "ocLh",
       "check(plausible,envelope)": [
         true,
         1.0
       ],
-      "bars": 2558,
+      "bars": 3653,
       "invalid_ohlc": 0,
       "dup_start": 0,
       "start_hour_utc_counts": {
-        "0": 2558
+        "0": 3653
       },
       "start_weekday_counts(0=Mon)": {
-        "0": 365,
-        "1": 365,
-        "2": 366,
-        "3": 365,
-        "4": 366,
-        "5": 365,
-        "6": 366
+        "0": 522,
+        "1": 522,
+        "2": 522,
+        "3": 521,
+        "4": 522,
+        "5": 522,
+        "6": 522
       },
-      "weekend_like_bars": 731,
-      "weekend_zero_range": 372,
-      "weekend_avg_range": 4.331031463748295,
-      "weekday_avg_range": 28.481733990147777,
-      "weekend_avg_volume": 1.0279473127279986,
-      "weekday_avg_volume": 57.197290754915265,
+      "weekend_like_bars": 1044,
+      "weekend_zero_range": 530,
+      "weekend_avg_range": 3.6736436781609227,
+      "weekday_avg_range": 25.204182828669985,
+      "weekend_avg_volume": 0.9380928919261671,
+      "weekday_avg_volume": 54.227105982701595,
       "first8": [
         [
           0,
@@ -708,52 +708,73 @@
     {
       "year": 2025,
       "month0": 0,
-      "status": "deadline"
+      "status": "ok",
+      "records": 744,
+      "first_start": "2025-01-01T00:00:00+00:00",
+      "last_start": "2025-01-31T23:00:00+00:00"
     },
     {
       "year": 2025,
       "month0": 11,
-      "status": "deadline"
+      "status": "ok",
+      "records": 744,
+      "first_start": "2025-12-01T00:00:00+00:00",
+      "last_start": "2025-12-31T23:00:00+00:00"
     },
     {
       "year": 2026,
       "month0": 0,
-      "status": "deadline"
+      "status": "ok",
+      "records": 744,
+      "first_start": "2026-01-01T00:00:00+00:00",
+      "last_start": "2026-01-31T23:00:00+00:00"
     },
     {
       "year": 2026,
       "month0": 1,
-      "status": "deadline"
+      "status": "fail"
     },
     {
       "year": 2026,
       "month0": 2,
-      "status": "deadline"
+      "status": "fail"
     },
     {
       "year": 2026,
       "month0": 3,
-      "status": "deadline"
+      "status": "ok",
+      "records": 720,
+      "first_start": "2026-04-01T00:00:00+00:00",
+      "last_start": "2026-04-30T23:00:00+00:00"
     },
     {
       "year": 2026,
       "month0": 4,
-      "status": "deadline"
+      "status": "fail"
     },
     {
       "year": 2026,
       "month0": 5,
-      "status": "deadline"
+      "status": "ok",
+      "records": 720,
+      "first_start": "2026-06-01T00:00:00+00:00",
+      "last_start": "2026-06-30T23:00:00+00:00"
     },
     {
       "year": 2026,
       "month0": 6,
-      "status": "deadline"
+      "status": "ok",
+      "records": 744,
+      "first_start": "2026-07-01T00:00:00+00:00",
+      "last_start": "2026-07-31T23:00:00+00:00"
     },
     {
       "year": 2026,
       "month0": 7,
-      "status": "deadline"
+      "status": "ok",
+      "records": 744,
+      "first_start": "2026-08-01T00:00:00+00:00",
+      "last_start": "2026-08-31T23:00:00+00:00"
     },
     {
       "year": 2026,
