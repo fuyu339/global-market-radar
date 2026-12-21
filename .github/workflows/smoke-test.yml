@@ -16,6 +16,9 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: List files
+        run: ls -R | head -50
+
       - name: Run connectivity test
         run: python scripts/smoke_test.py
 
