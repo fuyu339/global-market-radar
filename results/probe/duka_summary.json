@@ -1,0 +1,284 @@
+{
+  "run_at_utc": "2026-12-21T06:45:17.570455+00:00",
+  "results": {
+    "EURUSD": {
+      "bars": 365,
+      "first_date": "2017-01-01",
+      "last_date": "2017-12-31",
+      "duplicate_dates": 0,
+      "ohlc_invalid": 0,
+      "zero_range_bars": 53,
+      "weekend_dated_bars": 105,
+      "gaps_over_4_days": 0,
+      "gap_examples": [],
+      "price_min": 1.03403,
+      "price_max": 1.20923,
+      "first3": [
+        [
+          "2017-01-01",
+          1.05148,
+          1.05288,
+          1.05148,
+          1.0523
+        ],
+        [
+          "2017-01-02",
+          1.0523,
+          1.0526,
+          1.04501,
+          1.04575
+        ],
+        [
+          "2017-01-03",
+          1.04575,
+          1.04901,
+          1.03403,
+          1.04174
+        ]
+      ],
+      "last3": [
+        [
+          "2017-12-29",
+          1.19395,
+          1.20254,
+          1.19369,
+          1.19985
+        ],
+        [
+          "2017-12-30",
+          1.19985,
+          1.19985,
+          1.19985,
+          1.19985
+        ],
+        [
+          "2017-12-31",
+          1.19985,
+          1.19985,
+          1.19985,
+          1.19985
+        ]
+      ],
+      "divisor": 100000.0,
+      "field_order": "ocLh",
+      "interpretation_check(plausible,envelope_rate)": [
+        true,
+        1.0
+      ],
+      "year_notes": [
+        "2016: status 503",
+        "2018: status 503",
+        "2019: status 503",
+        "2020: status 503",
+        "2021: status 503",
+        "2022: status 503",
+        "2023: status 503",
+        "2024: status 503",
+        "2025: status ERR:<urlopen error _ssl.c:1001: The handshake operation timed out>",
+        "2026: status 404"
+      ]
+    },
+    "GBPUSD": {
+      "bars": 3653,
+      "first_date": "2016-01-01",
+      "last_date": "2025-12-31",
+      "duplicate_dates": 0,
+      "ohlc_invalid": 0,
+      "zero_range_bars": 527,
+      "weekend_dated_bars": 1044,
+      "gaps_over_4_days": 0,
+      "gap_examples": [],
+      "price_min": 1.03261,
+      "price_max": 1.50177,
+      "first3": [
+        [
+          "2016-01-01",
+          1.47293,
+          1.47293,
+          1.47293,
+          1.47293
+        ],
+        [
+          "2016-01-02",
+          1.47293,
+          1.47293,
+          1.47293,
+          1.47293
+        ],
+        [
+          "2016-01-03",
+          1.47336,
+          1.47433,
+          1.47262,
+          1.47352
+        ]
+      ],
+      "last3": [
+        [
+          "2025-12-29",
+          1.34969,
+          1.35155,
+          1.3469,
+          1.35085
+        ],
+        [
+          "2025-12-30",
+          1.35083,
+          1.35306,
+          1.34495,
+          1.34661
+        ],
+        [
+          "2025-12-31",
+          1.34663,
+          1.34833,
+          1.34016,
+          1.34724
+        ]
+      ],
+      "divisor": 100000.0,
+      "field_order": "ocLh",
+      "interpretation_check(plausible,envelope_rate)": [
+        true,
+        1.0
+      ],
+      "year_notes": [
+        "2026: status 404"
+      ]
+    },
+    "USDJPY": {
+      "bars": 365,
+      "first_date": "2019-01-01",
+      "last_date": "2019-12-31",
+      "duplicate_dates": 0,
+      "ohlc_invalid": 0,
+      "zero_range_bars": 52,
+      "weekend_dated_bars": 104,
+      "gaps_over_4_days": 0,
+      "gap_examples": [],
+      "price_min": 104.453,
+      "price_max": 112.399,
+      "first3": [
+        [
+          "2019-01-01",
+          109.648,
+          109.726,
+          109.606,
+          109.67
+        ],
+        [
+          "2019-01-02",
+          109.669,
+          109.68,
+          104.736,
+          107.427
+        ],
+        [
+          "2019-01-03",
+          107.433,
+          108.304,
+          106.746,
+          107.849
+        ]
+      ],
+      "last3": [
+        [
+          "2019-12-29",
+          109.408,
+          109.472,
+          109.406,
+          109.436
+        ],
+        [
+          "2019-12-30",
+          109.435,
+          109.451,
+          108.768,
+          108.871
+        ],
+        [
+          "2019-12-31",
+          108.874,
+          108.876,
+          108.47,
+          108.631
+        ]
+      ],
+      "divisor": 1000.0,
+      "field_order": "ocLh",
+      "interpretation_check(plausible,envelope_rate)": [
+        true,
+        1.0
+      ],
+      "year_notes": [
+        "2016: status 503",
+        "2017: status 503",
+        "2018: status ERR:The read operation timed out",
+        "2020: status 503",
+        "2021: status 503",
+        "2022: status 503",
+        "2023: skipped (deadline)",
+        "2024: skipped (deadline)",
+        "2025: skipped (deadline)",
+        "2026: skipped (deadline)"
+      ]
+    },
+    "AUDUSD": {
+      "bars": 0,
+      "divisor": null,
+      "field_order": null,
+      "interpretation_check(plausible,envelope_rate)": null,
+      "year_notes": [
+        "2016: skipped (deadline)",
+        "2017: skipped (deadline)",
+        "2018: skipped (deadline)",
+        "2019: skipped (deadline)",
+        "2020: skipped (deadline)",
+        "2021: skipped (deadline)",
+        "2022: skipped (deadline)",
+        "2023: skipped (deadline)",
+        "2024: skipped (deadline)",
+        "2025: skipped (deadline)",
+        "2026: skipped (deadline)"
+      ]
+    },
+    "EURGBP": {
+      "bars": 0,
+      "divisor": null,
+      "field_order": null,
+      "interpretation_check(plausible,envelope_rate)": null,
+      "year_notes": [
+        "2016: skipped (deadline)",
+        "2017: skipped (deadline)",
+        "2018: skipped (deadline)",
+        "2019: skipped (deadline)",
+        "2020: skipped (deadline)",
+        "2021: skipped (deadline)",
+        "2022: skipped (deadline)",
+        "2023: skipped (deadline)",
+        "2024: skipped (deadline)",
+        "2025: skipped (deadline)",
+        "2026: skipped (deadline)"
+      ]
+    },
+    "XAUUSD": {
+      "bars": 0,
+      "divisor": null,
+      "field_order": null,
+      "interpretation_check(plausible,envelope_rate)": null,
+      "year_notes": [
+        "2016: skipped (deadline)",
+        "2017: skipped (deadline)",
+        "2018: skipped (deadline)",
+        "2019: skipped (deadline)",
+        "2020: skipped (deadline)",
+        "2021: skipped (deadline)",
+        "2022: skipped (deadline)",
+        "2023: skipped (deadline)",
+        "2024: skipped (deadline)",
+        "2025: skipped (deadline)",
+        "2026: skipped (deadline)"
+      ]
+    }
+  }
+}
