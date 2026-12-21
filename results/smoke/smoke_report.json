@@ -1,0 +1,60 @@
+{
+  "run_at_utc": "2026-12-21T04:56:20.660727+00:00",
+  "results": [
+    {
+      "name": "Yahoo EURUSD D1",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX?range=1mo&interval=1d",
+      "ok": true,
+      "status": 200,
+      "bytes": 3423,
+      "seconds": 0.07,
+      "preview": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"EURUSD=X\",\"exchangeName\":\"CCY\",\"isCMEFuture\":false,\"fullExchangeName\":\"CCY\",\"instrumentType\":\"",
+      "rows": 21
+    },
+    {
+      "name": "Yahoo XAUUSD D1",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XAUUSD%3DX?range=1mo&interval=1d",
+      "ok": false,
+      "status": 404,
+      "error": "HTTPError"
+    },
+    {
+      "name": "Dukascopy EURUSD day candles (reachability only)",
+      "url": "https://datafeed.dukascopy.com/datafeed/EURUSD/2024/BID_candles_day_1.bi5",
+      "ok": true,
+      "error": "<urlopen error timed out>",
+      "status": 200,
+      "bytes": 4674,
+      "seconds": 15.17,
+      "preview": "]\u0000\u0000@\u0000P\"\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000h��51$\u0014�s�\u0002\u001f\u0013���s\r\u0019Aڸ\u0013�z$��X�g��h\u00148��[,s&\u0015�\u0014�;s]X\u000e?�ha��\u001d<\u0011�\u001e���� ��'ȯ�yUf��ؽb\u000b\u001a�V?\u0003X�eC g��\u001f0J\tl�\b�a� �\"JD���9RU�́�89�ဋ�\reZ��?�\u0010��Z�["
+    },
+    {
+      "name": "Eastmoney 510300 D1",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.510300&klt=101&fqt=0&beg=20240101&end=20500101&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57",
+      "ok": true,
+      "status": 200,
+      "bytes": 43726,
+      "seconds": 1.13,
+      "preview": "{\"rc\":0,\"rt\":17,\"svr\":181669691,\"lt\":2,\"full\":0,\"dlmkts\":\"\",\"dsc\":\"0\",\"data\":{\"code\":\"510300\",\"market\":1,\"name\":\"沪深300ETF华泰柏瑞\",\"decimal\":3,\"dktotal\":3",
+      "rows": 719
+    },
+    {
+      "name": "Tencent 510300 D1",
+      "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510300,day,,,100,qfq",
+      "ok": true,
+      "status": 200,
+      "bytes": 7975,
+      "seconds": 1.24,
+      "preview": "{\"code\":0,\"msg\":\"\",\"data\":{\"sh510300\":{\"qfqday\":[[\"2026-07-24\",\"4.750\",\"4.701\",\"4.759\",\"4.699\",\"10247632.000\"],[\"2026-07-27\",\"4.702\",\"4.753\",\"4.758\",\""
+    },
+    {
+      "name": "Stooq EURUSD D1",
+      "url": "https://stooq.com/q/d/l/?s=eurusd&i=d",
+      "ok": true,
+      "status": 200,
+      "bytes": 796,
+      "seconds": 0.67,
+      "preview": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>This site requires JavaScript t"
+    }
+  ]
+}
