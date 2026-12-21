@@ -1,21 +1,21 @@
 # Dukascopy v3 diagnostics
 
-Run at (UTC): 2026-12-21T08:45:59.021104+00:00
+Run at (UTC): 2026-12-21T09:09:55.627741+00:00
 
 | Symbol | Years have | Missing/404 | Bars | Invalid | Dup | Weekend-like | Weekend zero-range | Wkend avg range | Wkday avg range | Wkend avg vol | Wkday avg vol |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| EURUSD | 8 | 2016:missing, 2021:missing | 2922 | 0 | 0 | 835 | 419 | 0.0008721916167664663 | 0.007728921897460473 | 5018.592198245111 | 271261.7799603947 |
-| GBPUSD | 1 | 2017:missing, 2018:missing, 2019:missing, 2020:missing, 2021:missing, 2022:missing, 2023:missing, 2024:missing, 2025:missing | 366 | 0 | 0 | 105 | 53 | 0.0018774285714285611 | 0.014859080459770123 | 5357.312104724702 | 233902.17296755267 |
-| USDJPY | 0 | 2016:missing, 2017:missing, 2018:missing, 2019:missing, 2020:missing, 2021:missing, 2022:missing, 2023:missing, 2024:missing, 2025:missing |  |  |  |  |  |  |  |  |  |
+| EURUSD | 9 | 2016:missing | 3287 | 0 | 0 | 939 | 471 | 0.0008511075612353559 | 0.007561690800681434 | 4707.2811894848455 | 252223.94631401726 |
+| GBPUSD | 9 | 2025:missing | 3288 | 0 | 0 | 940 | 473 | 0.0013048936170212773 | 0.010954569846678025 | 4128.698093852591 | 167434.8820968186 |
+| USDJPY | 1 | 2017:missing, 2018:missing, 2019:missing, 2020:missing, 2021:missing, 2022:missing, 2023:missing, 2024:missing, 2025:missing | 366 | 0 | 0 | 105 | 53 | 0.17719047619047665 | 1.204164750957854 | 7132.565862165178 | 284040.1069953305 |
 | AUDUSD | 0 | 2016:missing, 2017:missing, 2018:missing, 2019:missing, 2020:missing, 2021:missing, 2022:missing, 2023:missing, 2024:missing, 2025:missing |  |  |  |  |  |  |  |  |  |
 | EURGBP | 0 | 2016:missing, 2017:missing, 2018:missing, 2019:missing, 2020:missing, 2021:missing, 2022:missing, 2023:missing, 2024:missing, 2025:missing |  |  |  |  |  |  |  |  |  |
 | XAUUSD | 0 | 2016:missing, 2017:missing, 2018:missing, 2019:missing, 2020:missing, 2021:missing, 2022:missing, 2023:missing, 2024:missing, 2025:missing |  |  |  |  |  |  |  |  |  |
 
 ## Bar start hour (UTC) counts and weekday counts
 
-- EURUSD: hours={0: 2922} weekdays={0: 418, 1: 418, 2: 418, 3: 417, 4: 416, 5: 417, 6: 418}
-- GBPUSD: hours={0: 366} weekdays={0: 52, 1: 52, 2: 52, 3: 52, 4: 53, 5: 53, 6: 52}
-- USDJPY: hours=None weekdays=None
+- EURUSD: hours={0: 3287} weekdays={0: 470, 1: 470, 2: 470, 3: 469, 4: 469, 5: 469, 6: 470}
+- GBPUSD: hours={0: 3288} weekdays={0: 470, 1: 470, 2: 469, 3: 469, 4: 470, 5: 470, 6: 470}
+- USDJPY: hours={0: 366} weekdays={0: 52, 1: 52, 2: 52, 3: 52, 4: 53, 5: 53, 6: 52}
 - AUDUSD: hours=None weekdays=None
 - EURGBP: hours=None weekdays=None
 - XAUUSD: hours=None weekdays=None
