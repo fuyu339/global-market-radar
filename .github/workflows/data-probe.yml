@@ -1,0 +1,32 @@
+name: data-probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: List files
+        run: ls -R | head -50
+
+      - name: Run data probe
+        run: python scripts/data_probe.py
+
+      - name: Commit summary only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/probe
+          git commit -m "data probe summary" || echo "nothing to commit"
+          git push
