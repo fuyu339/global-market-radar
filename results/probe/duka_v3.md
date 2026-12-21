@@ -1,23 +1,23 @@
 # Dukascopy v3 diagnostics
 
-Run at (UTC): 2026-12-21T09:40:35.398245+00:00
+Run at (UTC): 2026-12-21T10:04:22.694380+00:00
 
 | Symbol | Years have | Missing/404 | Bars | Invalid | Dup | Weekend-like | Weekend zero-range | Wkend avg range | Wkday avg range | Wkend avg vol | Wkday avg vol |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | EURUSD | 10 |  | 3653 | 0 | 0 | 1044 | 524 | 0.0008736494252873551 | 0.007704806439248758 | 5254.414424092377 | 272027.1473969313 |
 | GBPUSD | 10 |  | 3653 | 0 | 0 | 1044 | 525 | 0.0013014655172413798 | 0.010767247987734764 | 3999.595517651788 | 161563.68152992422 |
-| USDJPY | 8 | 2018:missing, 2019:missing | 2923 | 0 | 0 | 836 | 420 | 0.16855741626794227 | 1.0914312410158125 | 6411.138296565371 | 277217.71079478244 |
-| AUDUSD | 6 | 2017:missing, 2023:missing, 2024:missing, 2025:missing | 2192 | 0 | 0 | 626 | 314 | 0.000993322683706071 | 0.007079278416347381 | 3562.6287775496703 | 147563.05228834285 |
-| EURGBP | 0 | 2016:missing, 2017:missing, 2018:missing, 2019:missing, 2020:missing, 2021:missing, 2022:missing, 2023:missing, 2024:missing, 2025:missing |  |  |  |  |  |  |  |  |  |
+| USDJPY | 10 |  | 3653 | 0 | 0 | 1044 | 524 | 0.1532088122605361 | 1.0005086239938676 | 6102.712661648162 | 253806.65186052187 |
+| AUDUSD | 10 |  | 3653 | 0 | 0 | 1044 | 524 | 0.0009155268199233719 | 0.006629053277117669 | 3205.898186767695 | 133136.122358434 |
+| EURGBP | 7 | 2016:missing, 2017:missing, 2021:missing | 2557 | 0 | 0 | 730 | 366 | 0.0008271506849315071 | 0.005333869731800767 | 3337.8404670349537 | 139195.22762899497 |
 | XAUUSD | 0 | 2016:missing, 2017:missing, 2018:missing, 2019:missing, 2020:missing, 2021:missing, 2022:missing, 2023:missing, 2024:missing, 2025:missing |  |  |  |  |  |  |  |  |  |
 
 ## Bar start hour (UTC) counts and weekday counts
 
 - EURUSD: hours={0: 3653} weekdays={0: 522, 1: 522, 2: 522, 3: 521, 4: 522, 5: 522, 6: 522}
 - GBPUSD: hours={0: 3653} weekdays={0: 522, 1: 522, 2: 522, 3: 521, 4: 522, 5: 522, 6: 522}
-- USDJPY: hours={0: 2923} weekdays={0: 417, 1: 417, 2: 418, 3: 417, 4: 418, 5: 418, 6: 418}
-- AUDUSD: hours={0: 2192} weekdays={0: 313, 1: 313, 2: 313, 3: 313, 4: 314, 5: 314, 6: 312}
-- EURGBP: hours=None weekdays=None
+- USDJPY: hours={0: 3653} weekdays={0: 522, 1: 522, 2: 522, 3: 521, 4: 522, 5: 522, 6: 522}
+- AUDUSD: hours={0: 3653} weekdays={0: 522, 1: 522, 2: 522, 3: 521, 4: 522, 5: 522, 6: 522}
+- EURGBP: hours={0: 2557} weekdays={0: 366, 1: 366, 2: 366, 3: 365, 4: 364, 5: 365, 6: 365}
 - XAUUSD: hours=None weekdays=None
 
 ## First 8 raw bars (offset_s, start_utc, o, h, l, c, v)

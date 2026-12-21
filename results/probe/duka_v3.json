@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-21T09:40:35.398245+00:00",
+  "run_at_utc": "2026-12-21T10:04:22.694380+00:00",
   "diagnostics": [
     {
       "symbol": "EURUSD",
@@ -240,8 +240,8 @@
       "years": {
         "2016": "have",
         "2017": "have",
-        "2018": "missing",
-        "2019": "missing",
+        "2018": "have",
+        "2019": "have",
         "2020": "have",
         "2021": "have",
         "2022": "have",
@@ -249,34 +249,34 @@
         "2024": "have",
         "2025": "have"
       },
-      "years_have": 8,
+      "years_have": 10,
       "divisor": 1000.0,
       "order": "ocLh",
       "check(plausible,envelope)": [
         true,
         1.0
       ],
-      "bars": 2923,
+      "bars": 3653,
       "invalid_ohlc": 0,
       "dup_start": 0,
       "start_hour_utc_counts": {
-        "0": 2923
+        "0": 3653
       },
       "start_weekday_counts(0=Mon)": {
-        "0": 417,
-        "1": 417,
-        "2": 418,
-        "3": 417,
-        "4": 418,
-        "5": 418,
-        "6": 418
+        "0": 522,
+        "1": 522,
+        "2": 522,
+        "3": 521,
+        "4": 522,
+        "5": 522,
+        "6": 522
       },
-      "weekend_like_bars": 836,
-      "weekend_zero_range": 420,
-      "weekend_avg_range": 0.16855741626794227,
-      "weekday_avg_range": 1.0914312410158125,
-      "weekend_avg_volume": 6411.138296565371,
-      "weekday_avg_volume": 277217.71079478244,
+      "weekend_like_bars": 1044,
+      "weekend_zero_range": 524,
+      "weekend_avg_range": 0.1532088122605361,
+      "weekday_avg_range": 1.0005086239938676,
+      "weekend_avg_volume": 6102.712661648162,
+      "weekday_avg_volume": 253806.65186052187,
       "first8": [
         [
           0,
@@ -356,44 +356,44 @@
       "symbol": "AUDUSD",
       "years": {
         "2016": "have",
-        "2017": "missing",
+        "2017": "have",
         "2018": "have",
         "2019": "have",
         "2020": "have",
         "2021": "have",
         "2022": "have",
-        "2023": "missing",
-        "2024": "missing",
-        "2025": "missing"
+        "2023": "have",
+        "2024": "have",
+        "2025": "have"
       },
-      "years_have": 6,
+      "years_have": 10,
       "divisor": 100000.0,
       "order": "ocLh",
       "check(plausible,envelope)": [
         true,
         1.0
       ],
-      "bars": 2192,
+      "bars": 3653,
       "invalid_ohlc": 0,
       "dup_start": 0,
       "start_hour_utc_counts": {
-        "0": 2192
+        "0": 3653
       },
       "start_weekday_counts(0=Mon)": {
-        "0": 313,
-        "1": 313,
-        "2": 313,
-        "3": 313,
-        "4": 314,
-        "5": 314,
-        "6": 312
+        "0": 522,
+        "1": 522,
+        "2": 522,
+        "3": 521,
+        "4": 522,
+        "5": 522,
+        "6": 522
       },
-      "weekend_like_bars": 626,
-      "weekend_zero_range": 314,
-      "weekend_avg_range": 0.000993322683706071,
-      "weekday_avg_range": 0.007079278416347381,
-      "weekend_avg_volume": 3562.6287775496703,
-      "weekday_avg_volume": 147563.05228834285,
+      "weekend_like_bars": 1044,
+      "weekend_zero_range": 524,
+      "weekend_avg_range": 0.0009155268199233719,
+      "weekday_avg_range": 0.006629053277117669,
+      "weekend_avg_volume": 3205.898186767695,
+      "weekday_avg_volume": 133136.122358434,
       "first8": [
         [
           0,
@@ -474,16 +474,117 @@
       "years": {
         "2016": "missing",
         "2017": "missing",
-        "2018": "missing",
-        "2019": "missing",
-        "2020": "missing",
+        "2018": "have",
+        "2019": "have",
+        "2020": "have",
         "2021": "missing",
-        "2022": "missing",
-        "2023": "missing",
-        "2024": "missing",
-        "2025": "missing"
+        "2022": "have",
+        "2023": "have",
+        "2024": "have",
+        "2025": "have"
       },
-      "years_have": 0
+      "years_have": 7,
+      "divisor": 100000.0,
+      "order": "ocLh",
+      "check(plausible,envelope)": [
+        true,
+        1.0
+      ],
+      "bars": 2557,
+      "invalid_ohlc": 0,
+      "dup_start": 0,
+      "start_hour_utc_counts": {
+        "0": 2557
+      },
+      "start_weekday_counts(0=Mon)": {
+        "0": 366,
+        "1": 366,
+        "2": 366,
+        "3": 365,
+        "4": 364,
+        "5": 365,
+        "6": 365
+      },
+      "weekend_like_bars": 730,
+      "weekend_zero_range": 366,
+      "weekend_avg_range": 0.0008271506849315071,
+      "weekday_avg_range": 0.005333869731800767,
+      "weekend_avg_volume": 3337.8404670349537,
+      "weekday_avg_volume": 139195.22762899497,
+      "first8": [
+        [
+          0,
+          "2018-01-01T00:00:00+00:00",
+          0.88906,
+          0.88906,
+          0.88722,
+          0.88897,
+          6803.759765625
+        ],
+        [
+          86400,
+          "2018-01-02T00:00:00+00:00",
+          0.88897,
+          0.89178,
+          0.88586,
+          0.8872,
+          150869.53125
+        ],
+        [
+          172800,
+          "2018-01-03T00:00:00+00:00",
+          0.88722,
+          0.88998,
+          0.88479,
+          0.88892,
+          157150.6875
+        ],
+        [
+          259200,
+          "2018-01-04T00:00:00+00:00",
+          0.88892,
+          0.89241,
+          0.88801,
+          0.89034,
+          154923.5625
+        ],
+        [
+          345600,
+          "2018-01-05T00:00:00+00:00",
+          0.89037,
+          0.89079,
+          0.88652,
+          0.8866,
+          147894.390625
+        ],
+        [
+          432000,
+          "2018-01-06T00:00:00+00:00",
+          0.8866,
+          0.8866,
+          0.8866,
+          0.8866,
+          0.0
+        ],
+        [
+          518400,
+          "2018-01-07T00:00:00+00:00",
+          0.88666,
+          0.88748,
+          0.88644,
+          0.88664,
+          4829.0
+        ],
+        [
+          604800,
+          "2018-01-08T00:00:00+00:00",
+          0.88664,
+          0.88755,
+          0.88149,
+          0.88203,
+          110243.890625
+        ]
+      ]
     },
     {
       "symbol": "XAUUSD",
