@@ -1,6 +1,6 @@
 # Clean D1 (UTC day, flats dropped, Sunday merged into Monday)
 
-Run at (UTC): 2026-12-22T07:34:24.204882+00:00
+Run at (UTC): 2026-12-22T21:41:35.519562+00:00
 Fetch status: {'cached': 72, '404': 6}
 
 | Symbol | Bars | First | Last | Invalid | Dup | Holiday flats dropped | Sun merged | Sun unmerged | Non-flat Sat | Coverage vs weekdays | Gaps>4d | 2026 months present |
