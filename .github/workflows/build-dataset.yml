@@ -1,0 +1,46 @@
+name: build-dataset
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Restore Dukascopy cache (read only)
+        uses: actions/cache/restore@v4
+        with:
+          path: cache/duka
+          key: duka-cache-restore-only
+          restore-keys: |
+            duka-cache-
+
+      - name: Restore dataset cache
+        uses: actions/cache@v4
+        with:
+          path: cache/data
+          key: data-cache-${{ github.run_id }}
+          restore-keys: |
+            data-cache-
+
+      - name: Build dataset
+        run: python -u scripts/build_dataset.py
+
+      - name: Commit summary only
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/dataset
+          git commit -m "dataset report" || echo "nothing to commit"
+          git push
