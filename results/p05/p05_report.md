@@ -1,9 +1,9 @@
 # P0.5 signal-count rehearsal
 
-Run at (UTC): 2026-12-22T08:26:09.414408+00:00
+Run at (UTC): 2026-12-22T09:07:08.432414+00:00
 No profit, win rate or net R is computed here. Fills = order-trigger geometry only.
 De-dup rule: fills of the same strategy+direction closer than 5 bars count once.
-Time split (calendar): train <= 2022-05-08, valid <= 2024-06-18, oos after.
+Time split (calendar): train <= 2020-11-28, valid <= 2023-09-29, oos after.
 
 ## Funnel: PA0
 
@@ -15,9 +15,10 @@ Time split (calendar): train <= 2022-05-08, valid <= 2024-06-18, oos after.
 | AUDUSD | 2505 | 1202 | 166 | 140 | 40 | 40 | 33 | 29 | 3.02 |
 | EURGBP | 2505 | 1381 | 159 | 148 | 25 | 25 | 18 | 17 | 1.77 |
 | XAUUSD | 2492 | 939 | 122 | 110 | 24 | 24 | 20 | 19 | 1.98 |
+| 510300 | 3192 | 1079 | 107 | 88 | 15 | 15 | 12 | 12 | 0.91 |
 
-Total: {'bars': 15017, 'touch_intact_zone': 6583, 'pattern': 809, 'legal_target': 694, 'rr_net_ge_1.5': 164, 'order': 164, 'fill_in_3_bars': 138}
-Strictest step (lowest pass ratio): ('touch_intact_zone', 'pattern', 0.1229)
+Total: {'bars': 18209, 'touch_intact_zone': 7662, 'pattern': 916, 'legal_target': 782, 'rr_net_ge_1.5': 179, 'order': 179, 'fill_in_3_bars': 150}
+Strictest step (lowest pass ratio): ('touch_intact_zone', 'pattern', 0.1196)
 
 ## Funnel: GR0
 
@@ -29,9 +30,10 @@ Strictest step (lowest pass ratio): ('touch_intact_zone', 'pattern', 0.1229)
 | AUDUSD | 2505 | 1202 | 365 | 315 | 72 | 72 | 53 | 5.52 |
 | EURGBP | 2505 | 1381 | 395 | 357 | 71 | 71 | 58 | 6.04 |
 | XAUUSD | 2492 | 939 | 276 | 242 | 75 | 75 | 56 | 5.83 |
+| 510300 | 3192 | 1079 | 277 | 233 | 64 | 64 | 56 | 4.26 |
 
-Total: {'bars': 15017, 'touch_intact_zone': 6583, 'guard_close': 1950, 'legal_target': 1692, 'rr_net_ge_1.5': 447, 'fill': 447}
-Strictest step (lowest pass ratio): ('legal_target', 'rr_net_ge_1.5', 0.2642)
+Total: {'bars': 18209, 'touch_intact_zone': 7662, 'guard_close': 2227, 'legal_target': 1925, 'rr_net_ge_1.5': 511, 'fill': 511}
+Strictest step (lowest pass ratio): ('legal_target', 'rr_net_ge_1.5', 0.2655)
 
 ## Funnel: GB0
 
@@ -43,9 +45,10 @@ Strictest step (lowest pass ratio): ('legal_target', 'rr_net_ge_1.5', 0.2642)
 | AUDUSD | 303 | 144 | 78 | 24 | 24 | 20 | 2.08 |
 | EURGBP | 347 | 162 | 93 | 11 | 11 | 9 | 0.94 |
 | XAUUSD | 241 | 109 | 49 | 12 | 12 | 11 | 1.15 |
+| 510300 | 325 | 116 | 50 | 10 | 10 | 10 | 0.76 |
 
-Total: {'breakout_events': 1780, 'retest_in_6_bars': 777, 'legal_target': 414, 'rr_net_ge_1.5': 80, 'fill': 80}
-Strictest step (lowest pass ratio): ('legal_target', 'rr_net_ge_1.5', 0.1932)
+Total: {'breakout_events': 2105, 'retest_in_6_bars': 893, 'legal_target': 464, 'rr_net_ge_1.5': 90, 'fill': 90}
+Strictest step (lowest pass ratio): ('legal_target', 'rr_net_ge_1.5', 0.194)
 
 ## Frequency rating (doc table 25.4), per instrument, fills per year
 
@@ -57,27 +60,28 @@ Strictest step (lowest pass ratio): ('legal_target', 'rr_net_ge_1.5', 0.1932)
 | AUDUSD | 3.02 (severe shortage (<5/yr)) | 5.52 (few (5-10/yr)) | 2.08 (severe shortage (<5/yr)) |
 | EURGBP | 1.77 (severe shortage (<5/yr)) | 6.04 (few (5-10/yr)) | 0.94 (severe shortage (<5/yr)) |
 | XAUUSD | 1.98 (severe shortage (<5/yr)) | 5.83 (few (5-10/yr)) | 1.15 (severe shortage (<5/yr)) |
+| 510300 | 0.91 (severe shortage (<5/yr)) | 4.26 (severe shortage (<5/yr)) | 0.76 (severe shortage (<5/yr)) |
 
 ## Effective sample size (N_eff = min(cluster count, design-effect method, rho=0.3))
 
 | Strategy | Period | N fills | Clusters | N_eff | Verdict (all periods) |
 |---|---|---|---|---|---|
-| PA0 | all | 121 | 83 | 83 | INSUFFICIENT (below floor; max grade INCONCLUSIVE) |
-| PA0 | train | 66 | 46 | 46 |  |
-| PA0 | valid | 28 | 18 | 18 |  |
-| PA0 | oos | 27 | 19 | 19 |  |
-| GR0 | all | 334 | 146 | 146 | FEASIBLE (meets ideal targets) |
-| GR0 | train | 182 | 84 | 84 |  |
-| GR0 | valid | 77 | 32 | 32 |  |
-| GR0 | oos | 75 | 30 | 30 |  |
-| GB0 | all | 69 | 53 | 53 | INSUFFICIENT (below floor; max grade INCONCLUSIVE) |
-| GB0 | train | 32 | 24 | 24 |  |
-| GB0 | valid | 25 | 18 | 18 |  |
-| GB0 | oos | 12 | 11 | 11 |  |
-| OR | all | 450 | 162 | 162 | FEASIBLE (meets ideal targets) |
-| OR | train | 242 | 94 | 94 |  |
-| OR | valid | 112 | 35 | 35 |  |
-| OR | oos | 96 | 34 | 34 |  |
+| PA0 | all | 133 | 95 | 95 | MARGINAL (between floor and ideal targets) |
+| PA0 | train | 54 | 37 | 37 |  |
+| PA0 | valid | 37 | 30 | 30 |  |
+| PA0 | oos | 42 | 28 | 28 |  |
+| GR0 | all | 390 | 190 | 190 | FEASIBLE (meets ideal targets) |
+| GR0 | train | 167 | 87 | 87 |  |
+| GR0 | valid | 108 | 55 | 55 |  |
+| GR0 | oos | 115 | 48 | 48 |  |
+| GB0 | all | 79 | 62 | 62 | INSUFFICIENT (below floor; max grade INCONCLUSIVE) |
+| GB0 | train | 28 | 21 | 21 |  |
+| GB0 | valid | 28 | 23 | 23 |  |
+| GB0 | oos | 23 | 18 | 18 |  |
+| OR | all | 521 | 215 | 215 | FEASIBLE (meets ideal targets) |
+| OR | train | 214 | 96 | 96 |  |
+| OR | valid | 155 | 65 | 65 |  |
+| OR | oos | 152 | 54 | 54 |  |
 
 ## Notes and limits
 
