@@ -25,16 +25,42 @@ ETFS = [("510300", "1.510300"), ("159915", "0.159915"),
         ("512480", "1.512480"), ("513100", "1.513100")]
 
 
-def get(url, tries=3):
+LAST_ERR = {"msg": ""}
+
+
+def get(url, tries=4):
+    waits = [5, 15, 30, 60]
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8", errors="replace")
         except Exception as e:
-            print("GET failed:", str(e)[:80], flush=True)
-            time.sleep(3 * (i + 1))
+            LAST_ERR["msg"] = str(e)[:100]
+            print("GET failed:", LAST_ERR["msg"], flush=True)
+            time.sleep(waits[min(i, len(waits) - 1)])
     return None
+
+
+def fetch_cached(secid, fqt, url):
+    """Fresh download if possible (3 s pacing); fall back to the cached raw response.
+    Cached data is valid for the research snapshot because its cutoff is fixed."""
+    os.makedirs("cache/data/etf_raw", exist_ok=True)
+    path = "cache/data/etf_raw/%s_%d.json" % (secid, fqt)
+    text = get(url % (secid, fqt))
+    time.sleep(3)
+    if text:
+        try:
+            parse_em(text)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+            return text, "fresh"
+        except Exception as e:
+            LAST_ERR["msg"] = "parse: " + str(e)[:80]
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            return f.read(), "cache"
+    return None, "none"
 
 
 def env_ok(o, h, l, c):
@@ -70,10 +96,10 @@ def load_etf(secid, now_utc):
     url = ("https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=%s"
            "&klt=101&fqt=%d&beg=19900101&end=20500101"
            "&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57")
-    t0 = get(url % (secid, 0))
-    t1 = get(url % (secid, 1))
+    t0, src0 = fetch_cached(secid, 0, url)
+    t1, src1 = fetch_cached(secid, 1, url)
     if not t0 or not t1:
-        return None, None, {"error": "download failed"}
+        return None, None, {"error": "download failed: " + LAST_ERR["msg"]}
     name, raw = parse_em(t0)
     _, adj = parse_em(t1)
     now_cst = now_utc + dt.timedelta(hours=8)
@@ -92,7 +118,8 @@ def load_etf(secid, now_utc):
         rows.append({"date": d, "o": o, "h": h, "l": l, "c": c, "v": v, "amt": amt,
                      "ao": ao, "ah": ah, "al": al, "ac": ac})
     return name, rows, {"dropped_incomplete_bars": dropped_incomplete,
-                        "missing_in_adjusted": only_one}
+                        "missing_in_adjusted": only_one,
+                        "source_unadjusted": src0, "source_adjusted": src1}
 
 
 def gaps(dates, limit):
