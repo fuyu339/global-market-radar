@@ -13,7 +13,7 @@ import duka_fetch as D
 
 CACHE = D.CACHE
 SYMS = D.SYMS
-DAY_YEARS = list(range(2016, 2026))
+DAY_YEARS = list(range(2010, 2026))
 HOUR_YEAR = 2026
 VALID_YEAR = 2025
 VALID_SYMS = ["EURUSD", "XAUUSD"]
