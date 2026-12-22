@@ -1,0 +1,24 @@
+# Frozen sample-size targets and decisions (spec v4.2-V 1.1, chapter 05 / 35). FROZEN 2026-12-22.
+snapshot:
+  cutoff: 2026-07-31          # bars after this date are HOLDOUT and must not be inspected
+  holdout_rule: not to be viewed until rules are frozen; used once afterwards
+sample_targets:               # not lowered from the spec ideals
+  full_sample:   {ideal: {N: 200, N_eff: 100}, floor: {N: 100, N_eff: 50}}
+  out_of_sample: {ideal: {N: 50,  N_eff: 30},  floor: {N: 30,  N_eff: 20}}
+n_eff_method:
+  A: clusters = distinct (correlation group, calendar month) containing >= 1 de-duplicated fill
+  B: N / (1 + (m - 1) * rho), m = fills per cluster, rho = 0.3 (conservative, no data basis)
+  value: min(A, B)
+dedup_rule: fills of the same strategy and direction closer than 5 bars count once
+split: {train: 0.60, valid: 0.20, oos: 0.20, by: calendar time}
+p05_observation_2026_12_22:   # counts only, no profit statistics
+  assets_run: [EURUSD, GBPUSD, USDJPY, AUDUSD, EURGBP, XAUUSD, 510300]
+  PA0: {N: 133, N_eff: 95, verdict: MARGINAL}
+  GR0: {N: 390, N_eff: 190, verdict: FEASIBLE}
+  GB0: {N: 79,  N_eff: 62, verdict: INSUFFICIENT}
+  OR:  {N: 521, N_eff: 215, verdict: FEASIBLE}
+countermeasures_in_order:     # spec 5.4; rules must NOT be loosened
+  1: extend FX/gold history back to 2010
+  2: add assets in this order [USDCAD, NZDUSD, USDCHF, 510500, 512100, XAGUSD]
+  3: enable H4 for FX and gold
+status: countermeasure 1 triggered (GB0 insufficient, PA0 marginal)
