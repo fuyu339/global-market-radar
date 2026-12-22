@@ -1,0 +1,30 @@
+# Pre-registered primary hypotheses (spec v4.2-V 1.1, chapter 02). FROZEN.
+# Registered on 2026-12-22, BEFORE any profit/loss statistic was computed.
+# Only P0.5 signal counts have been seen at this point.
+# Multiple-testing control: Holm correction across H1-H5, alpha = 0.05 (one-sided).
+# Everything not listed here is EXPLORATORY (FDR, q = 0.10) and cannot support a claim of validity.
+hypotheses:
+  - id: H1
+    statement: PA0 mean net R is higher than the same patterns without a key-level requirement (Z01)
+    baseline: Z01
+    metric: per-trade net R difference
+  - id: H2
+    statement: GR0 mean net R is greater than 0 and higher than the simple-reversal baseline
+    baseline: simple_reversal
+    metric: per-trade net R
+  - id: H3
+    statement: GB0 mean net R is greater than 0 and higher than the random baseline
+    baseline: random_matched
+    metric: per-trade net R
+  - id: H4
+    statement: Each of three pre-specified enhancements improves mean net R over its own base model
+    enhancements: [strict_3bar_arrival_trend, half_bar_confirmation, adx_25]
+    metric: per-trade net R difference
+  - id: H5
+    statement: The OR combination out-of-sample mean net R is not lower than the best single strategy
+    baseline: best_single
+    metric: per-trade net R
+test_procedure:
+  test: one-sided, block bootstrap (>= 2000 resamples, fixed seed)
+  when: once, on the out-of-sample segment, after all rules are frozen
+  correction: Holm, alpha 0.05
