@@ -38,7 +38,7 @@ def main():
                 ("browser_headers", "push2his.eastmoney.com", h_browser),
                 ("host_67", "67.push2his.eastmoney.com", h_browser),
                 ("host_19", "19.push2his.eastmoney.com", h_browser)]
-    for name, host, hd in variants:
+    for name, host, hd in []:
         st, body, sec, err = get(em_url(host, "0.159915", 0), hd)
         rows = None
         if body:
@@ -53,7 +53,7 @@ def main():
         for fq in ("", "qfq"):
             rows_all, pages, err = {}, 0, None
             end = ""
-            for _ in range(6):
+            for _ in range(10):
                 url = ("https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=%s%s,day,,%s,2000,%s"
                        % (ex, code, end, fq))
                 st, body, sec, e = get(url, h_plain)
@@ -75,7 +75,7 @@ def main():
                         rows_all[r[0]] = r[:6]
                         new += 1
                 first = min(r[0] for r in arr)
-                if new == 0 or len(arr) < 2000:
+                if new == 0:
                     break
                 end = (dt.date.fromisoformat(first) - dt.timedelta(days=1)).isoformat()
                 time.sleep(2)
