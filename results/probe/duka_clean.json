@@ -1,17 +1,16 @@
 {
-  "run_at_utc": "2026-12-22T01:37:27.224804+00:00",
+  "run_at_utc": "2026-12-22T04:04:22.961137+00:00",
   "fetch_status": {
-    "cached": 46,
-    "ok": 24,
-    "fail": 3,
-    "404": 5
+    "cached": 70,
+    "ok": 2,
+    "404": 6
   },
   "clean": [
     {
       "symbol": "EURUSD",
-      "bars": 2824,
+      "bars": 2845,
       "first": "2016-01-04",
-      "last": "2026-10-30",
+      "last": "2026-11-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
@@ -20,10 +19,10 @@
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 563,
+      "sunday_merged": 568,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2825,
+      "expected_weekdays_in_range": 2846,
       "coverage_vs_weekdays": 0.9996,
       "gaps_over_4d": 0,
       "gap_examples": [],
@@ -37,7 +36,8 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ],
       "first3": [
         [
@@ -64,25 +64,25 @@
       ],
       "last3": [
         [
-          "2026-10-28",
-          1.11265,
-          1.11694,
-          1.11129,
-          1.11553
+          "2026-11-26",
+          1.09701,
+          1.0989,
+          1.09571,
+          1.09693
         ],
         [
-          "2026-10-29",
-          1.11556,
-          1.11921,
-          1.11042,
-          1.11825
+          "2026-11-27",
+          1.09696,
+          1.09863,
+          1.09309,
+          1.09372
         ],
         [
-          "2026-10-30",
-          1.11824,
-          1.12148,
-          1.11362,
-          1.1155
+          "2026-11-30",
+          1.09417,
+          1.09417,
+          1.08637,
+          1.08825
         ]
       ]
     },
@@ -168,7 +168,7 @@
     },
     {
       "symbol": "USDJPY",
-      "bars": 2823,
+      "bars": 2845,
       "first": "2016-01-04",
       "last": "2026-11-30",
       "invalid_ohlc": 0,
@@ -179,19 +179,13 @@
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 564,
+      "sunday_merged": 568,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
       "expected_weekdays_in_range": 2846,
-      "coverage_vs_weekdays": 0.9919,
-      "gaps_over_4d": 1,
-      "gap_examples": [
-        [
-          "2026-09-30",
-          "2026-11-02",
-          33
-        ]
-      ],
+      "coverage_vs_weekdays": 0.9996,
+      "gaps_over_4d": 0,
+      "gap_examples": [],
       "hour_year_months_present": [
         0,
         1,
@@ -202,6 +196,7 @@
         6,
         7,
         8,
+        9,
         10
       ],
       "first3": [
