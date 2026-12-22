@@ -2,7 +2,7 @@
   "manifest": {
     "snapshot_id": "snap-2026-07-31",
     "cutoff": "2026-07-31",
-    "built_at_utc": "2026-12-22T08:53:23.390478+00:00",
+    "built_at_utc": "2026-12-22T21:42:16.844422+00:00",
     "hashes": {
       "EURUSD": {
         "sha256": "bf796593874a9c54347284de206b381fd39b30dfa9078108f7376cd90712f39f",
@@ -31,6 +31,18 @@
       "510300": {
         "sha256": "02cc63bd4056ac27460ba4850dc3a5bc12eabd6867e0f5fa03b5464db6f34382",
         "bars": 3446
+      },
+      "159915": {
+        "sha256": "5b0f2a56c99f4d62ed8573d0ea9fa20f935d7cf2756c9e04f1ea0538ff6d3cb3",
+        "bars": 3554
+      },
+      "512480": {
+        "sha256": "74c9e9b69268052805f59701134cff52923d6675f100cc7af5af572c4d2e0764",
+        "bars": 1732
+      },
+      "513100": {
+        "sha256": "10c482abc73715e4c8df2d422a45393cf06a8ecc6e202f21fda2c36374d5ce25",
+        "bars": 3212
       }
     }
   },
@@ -179,25 +191,184 @@
       ],
       "coverage_vs_weekdays": null,
       "avg_turnover_20d_cny": 6915548308,
-      "grade": "A",
+      "grade": "S",
       "info": {
+        "unadjusted_source": "eastmoney (cache)",
+        "adjusted_source": "eastmoney_qfq (cache)",
+        "xcheck": {
+          "common": 3542,
+          "match": 3540,
+          "match_rate": 0.9994,
+          "coverage_vs_eastmoney": 1.0,
+          "tencent_vol_to_amount_ratio_median": 1.0,
+          "first_mismatches": [
+            [
+              "2014-04-23",
+              [
+                2.181,
+                2.194,
+                2.177,
+                2.184
+              ],
+              [
+                2.181,
+                2.194,
+                2.177,
+                2.186
+              ]
+            ],
+            [
+              "2016-01-04",
+              [
+                3.776,
+                3.776,
+                3.528,
+                3.535
+              ],
+              [
+                3.776,
+                3.776,
+                3.528,
+                3.53
+              ]
+            ]
+          ]
+        },
         "dropped_incomplete_bars": 0,
-        "missing_in_adjusted": 0,
-        "source_unadjusted": "fresh",
-        "source_adjusted": "cache"
+        "bars_without_adjusted_value": 0
       }
     },
     {
       "id": "159915",
-      "error": "download failed: Remote end closed connection without response"
+      "name": "159915",
+      "official_name": null,
+      "cls": "ETF",
+      "bars": 3554,
+      "holdout_bars": 96,
+      "first": "2011-12-09",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 61,
+      "gap_examples_over_10d": [
+        [
+          "2020-01-23",
+          "2020-02-03",
+          11
+        ],
+        [
+          "2023-09-28",
+          "2023-10-09",
+          11
+        ],
+        [
+          "2024-02-08",
+          "2024-02-19",
+          11
+        ],
+        [
+          "2026-02-13",
+          "2026-02-24",
+          11
+        ]
+      ],
+      "coverage_vs_weekdays": null,
+      "avg_turnover_20d_cny": null,
+      "grade": "B",
+      "info": {
+        "unadjusted_source": "tencent",
+        "adjusted_source": "MISSING (structure uses unadjusted)",
+        "dropped_incomplete_bars": 0,
+        "bars_without_adjusted_value": 3650
+      }
     },
     {
       "id": "512480",
-      "error": "download failed: Remote end closed connection without response"
+      "name": "512480",
+      "official_name": null,
+      "cls": "ETF",
+      "bars": 1732,
+      "holdout_bars": 96,
+      "first": "2019-06-12",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 28,
+      "gap_examples_over_10d": [
+        [
+          "2020-01-23",
+          "2020-02-03",
+          11
+        ],
+        [
+          "2023-09-28",
+          "2023-10-09",
+          11
+        ],
+        [
+          "2024-02-08",
+          "2024-02-19",
+          11
+        ],
+        [
+          "2026-02-13",
+          "2026-02-24",
+          11
+        ]
+      ],
+      "coverage_vs_weekdays": null,
+      "avg_turnover_20d_cny": null,
+      "grade": "B",
+      "info": {
+        "unadjusted_source": "tencent",
+        "adjusted_source": "MISSING (structure uses unadjusted)",
+        "dropped_incomplete_bars": 0,
+        "bars_without_adjusted_value": 1828
+      }
     },
     {
       "id": "513100",
-      "error": "download failed: Remote end closed connection without response"
+      "name": "513100",
+      "official_name": null,
+      "cls": "ETF",
+      "bars": 3212,
+      "holdout_bars": 96,
+      "first": "2013-05-15",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 53,
+      "gap_examples_over_10d": [
+        [
+          "2020-01-23",
+          "2020-02-03",
+          11
+        ],
+        [
+          "2023-09-28",
+          "2023-10-09",
+          11
+        ],
+        [
+          "2024-02-08",
+          "2024-02-19",
+          11
+        ],
+        [
+          "2026-02-13",
+          "2026-02-24",
+          11
+        ]
+      ],
+      "coverage_vs_weekdays": null,
+      "avg_turnover_20d_cny": null,
+      "grade": "B",
+      "info": {
+        "unadjusted_source": "tencent",
+        "adjusted_source": "MISSING (structure uses unadjusted)",
+        "dropped_incomplete_bars": 0,
+        "bars_without_adjusted_value": 3308
+      }
     }
   ]
 }

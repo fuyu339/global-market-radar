@@ -1,8 +1,8 @@
 {
-  "run_at_utc": "2026-12-22T09:07:08.432414+00:00",
+  "run_at_utc": "2026-12-22T21:42:38.467300+00:00",
   "split": {
-    "train_end": "2020-11-28",
-    "valid_end": "2023-09-29"
+    "train_end": "2020-09-20",
+    "valid_end": "2023-08-26"
   },
   "instruments": {
     "EURUSD": {
@@ -345,130 +345,274 @@
         "GR0": 4.26,
         "GB0": 0.76
       }
+    },
+    "159915": {
+      "funnel": {
+        "PA0": {
+          "bars": 3300,
+          "touch_intact_zone": 1022,
+          "pattern": 105,
+          "legal_target": 92,
+          "rr_net_ge_1.5": 21,
+          "order": 21,
+          "fill_in_3_bars": 16
+        },
+        "GR0": {
+          "bars": 3300,
+          "touch_intact_zone": 1022,
+          "guard_close": 310,
+          "legal_target": 263,
+          "rr_net_ge_1.5": 96,
+          "fill": 96
+        },
+        "GB0": {
+          "breakout_events": 321,
+          "retest_in_6_bars": 114,
+          "legal_target": 66,
+          "rr_net_ge_1.5": 15,
+          "fill": 15
+        }
+      },
+      "extra": {
+        "PA0_eng_only": 62,
+        "PA0_no_target": 13,
+        "PA0_pin_only": 43
+      },
+      "info": {
+        "zones": 1125,
+        "bars": 3554
+      },
+      "years": 13.6,
+      "fills_dedup": {
+        "PA0": 14,
+        "GR0": 75,
+        "GB0": 13
+      },
+      "per_year": {
+        "PA0": 1.03,
+        "GR0": 5.51,
+        "GB0": 0.96
+      }
+    },
+    "512480": {
+      "funnel": {
+        "PA0": {
+          "bars": 1478,
+          "touch_intact_zone": 573,
+          "pattern": 68,
+          "legal_target": 58,
+          "rr_net_ge_1.5": 11,
+          "order": 11,
+          "fill_in_3_bars": 9
+        },
+        "GR0": {
+          "bars": 1478,
+          "touch_intact_zone": 573,
+          "guard_close": 154,
+          "legal_target": 125,
+          "rr_net_ge_1.5": 36,
+          "fill": 36
+        },
+        "GB0": {
+          "breakout_events": 162,
+          "retest_in_6_bars": 78,
+          "legal_target": 46,
+          "rr_net_ge_1.5": 8,
+          "fill": 8
+        }
+      },
+      "extra": {
+        "PA0_eng_only": 38,
+        "PA0_no_target": 10,
+        "PA0_pin_only": 30
+      },
+      "info": {
+        "zones": 548,
+        "bars": 1732
+      },
+      "years": 6.1,
+      "fills_dedup": {
+        "PA0": 9,
+        "GR0": 29,
+        "GB0": 6
+      },
+      "per_year": {
+        "PA0": 1.47,
+        "GR0": 4.75,
+        "GB0": 0.98
+      }
+    },
+    "513100": {
+      "funnel": {
+        "PA0": {
+          "bars": 2958,
+          "touch_intact_zone": 594,
+          "pattern": 55,
+          "legal_target": 39,
+          "rr_net_ge_1.5": 23,
+          "order": 23,
+          "fill_in_3_bars": 17
+        },
+        "GR0": {
+          "bars": 2958,
+          "touch_intact_zone": 594,
+          "guard_close": 123,
+          "legal_target": 76,
+          "rr_net_ge_1.5": 31,
+          "fill": 31
+        },
+        "GB0": {
+          "breakout_events": 242,
+          "retest_in_6_bars": 40,
+          "legal_target": 12,
+          "rr_net_ge_1.5": 3,
+          "fill": 3
+        }
+      },
+      "extra": {
+        "PA0_eng_only": 19,
+        "PA0_pin_only": 36,
+        "PA0_no_target": 16
+      },
+      "info": {
+        "zones": 873,
+        "bars": 3212
+      },
+      "years": 12.17,
+      "fills_dedup": {
+        "PA0": 17,
+        "GR0": 28,
+        "GB0": 3
+      },
+      "per_year": {
+        "PA0": 1.4,
+        "GR0": 2.3,
+        "GB0": 0.25
+      }
     }
   },
   "summary": {
     "PA0": {
       "all": {
-        "N": 133,
-        "clusters": 95,
-        "N_eff": 95,
-        "N_eff_A": 95,
-        "N_eff_B": 118.8
+        "N": 173,
+        "clusters": 131,
+        "N_eff": 131,
+        "N_eff_A": 131,
+        "N_eff_B": 157.8
       },
       "train": {
-        "N": 54,
-        "clusters": 37,
-        "N_eff": 37,
-        "N_eff_A": 37,
-        "N_eff_B": 47.5
+        "N": 70,
+        "clusters": 52,
+        "N_eff": 52,
+        "N_eff_A": 52,
+        "N_eff_B": 63.4
       },
       "valid": {
-        "N": 37,
-        "clusters": 30,
-        "N_eff": 30,
-        "N_eff_A": 30,
-        "N_eff_B": 34.6
+        "N": 55,
+        "clusters": 45,
+        "N_eff": 45,
+        "N_eff_A": 45,
+        "N_eff_B": 51.6
       },
       "oos": {
-        "N": 42,
-        "clusters": 28,
-        "N_eff": 28,
-        "N_eff_A": 28,
-        "N_eff_B": 36.5
+        "N": 48,
+        "clusters": 34,
+        "N_eff": 34,
+        "N_eff_A": 34,
+        "N_eff_B": 42.7
       },
       "verdict": "MARGINAL (between floor and ideal targets)"
     },
     "GR0": {
       "all": {
-        "N": 390,
-        "clusters": 190,
-        "N_eff": 190,
-        "N_eff_A": 190,
-        "N_eff_B": 296.4
+        "N": 522,
+        "clusters": 271,
+        "N_eff": 271,
+        "N_eff_A": 271,
+        "N_eff_B": 408.5
       },
       "train": {
-        "N": 167,
-        "clusters": 87,
-        "N_eff": 87,
-        "N_eff_A": 87,
-        "N_eff_B": 130.9
+        "N": 217,
+        "clusters": 114,
+        "N_eff": 114,
+        "N_eff_A": 114,
+        "N_eff_B": 170.7
       },
       "valid": {
-        "N": 108,
-        "clusters": 55,
-        "N_eff": 55,
-        "N_eff_A": 55,
-        "N_eff_B": 83.8
+        "N": 152,
+        "clusters": 85,
+        "N_eff": 85,
+        "N_eff_A": 85,
+        "N_eff_B": 122.9
       },
       "oos": {
-        "N": 115,
-        "clusters": 48,
-        "N_eff": 48,
-        "N_eff_A": 48,
-        "N_eff_B": 81.1
+        "N": 153,
+        "clusters": 73,
+        "N_eff": 73,
+        "N_eff_A": 73,
+        "N_eff_B": 115.1
       },
       "verdict": "FEASIBLE (meets ideal targets)"
     },
     "GB0": {
       "all": {
-        "N": 79,
-        "clusters": 62,
-        "N_eff": 62,
-        "N_eff_A": 62,
-        "N_eff_B": 73.0
+        "N": 101,
+        "clusters": 84,
+        "N_eff": 84,
+        "N_eff_A": 84,
+        "N_eff_B": 95.2
       },
       "train": {
-        "N": 28,
-        "clusters": 21,
-        "N_eff": 21,
-        "N_eff_A": 21,
-        "N_eff_B": 25.5
+        "N": 31,
+        "clusters": 26,
+        "N_eff": 26,
+        "N_eff_A": 26,
+        "N_eff_B": 29.3
       },
       "valid": {
-        "N": 28,
-        "clusters": 23,
-        "N_eff": 23,
-        "N_eff_A": 23,
-        "N_eff_B": 26.3
+        "N": 41,
+        "clusters": 34,
+        "N_eff": 34,
+        "N_eff_A": 34,
+        "N_eff_B": 38.6
       },
       "oos": {
-        "N": 23,
-        "clusters": 18,
-        "N_eff": 18,
-        "N_eff_A": 18,
-        "N_eff_B": 21.2
+        "N": 29,
+        "clusters": 24,
+        "N_eff": 24,
+        "N_eff_A": 24,
+        "N_eff_B": 27.3
       },
       "verdict": "INSUFFICIENT (below floor; max grade INCONCLUSIVE)"
     },
     "OR": {
       "all": {
-        "N": 521,
-        "clusters": 215,
-        "N_eff": 215,
-        "N_eff_A": 215,
-        "N_eff_B": 365.1
+        "N": 698,
+        "clusters": 318,
+        "N_eff": 318,
+        "N_eff_A": 318,
+        "N_eff_B": 513.8
       },
       "train": {
-        "N": 214,
-        "clusters": 96,
-        "N_eff": 96,
-        "N_eff_A": 96,
-        "N_eff_B": 156.3
+        "N": 275,
+        "clusters": 134,
+        "N_eff": 134,
+        "N_eff_A": 134,
+        "N_eff_B": 209.0
       },
       "valid": {
-        "N": 155,
-        "clusters": 65,
-        "N_eff": 65,
-        "N_eff_A": 65,
-        "N_eff_B": 109.5
+        "N": 224,
+        "clusters": 103,
+        "N_eff": 103,
+        "N_eff_A": 103,
+        "N_eff_B": 165.6
       },
       "oos": {
-        "N": 152,
-        "clusters": 54,
-        "N_eff": 54,
-        "N_eff_A": 54,
-        "N_eff_B": 98.4
+        "N": 199,
+        "clusters": 83,
+        "N_eff": 83,
+        "N_eff_A": 83,
+        "N_eff_B": 140.2
       },
       "verdict": "FEASIBLE (meets ideal targets)"
     }
@@ -476,47 +620,47 @@
   "strict": {
     "PA0": {
       "totals": {
-        "bars": 18209,
-        "touch_intact_zone": 7662,
-        "pattern": 916,
-        "legal_target": 782,
-        "rr_net_ge_1.5": 179,
-        "order": 179,
-        "fill_in_3_bars": 150
+        "bars": 25945,
+        "touch_intact_zone": 9851,
+        "pattern": 1144,
+        "legal_target": 971,
+        "rr_net_ge_1.5": 234,
+        "order": 234,
+        "fill_in_3_bars": 192
       },
       "strictest_step": [
         "touch_intact_zone",
         "pattern",
-        0.1196
+        0.1161
       ]
     },
     "GR0": {
       "totals": {
-        "bars": 18209,
-        "touch_intact_zone": 7662,
-        "guard_close": 2227,
-        "legal_target": 1925,
-        "rr_net_ge_1.5": 511,
-        "fill": 511
+        "bars": 25945,
+        "touch_intact_zone": 9851,
+        "guard_close": 2814,
+        "legal_target": 2389,
+        "rr_net_ge_1.5": 674,
+        "fill": 674
       },
       "strictest_step": [
         "legal_target",
         "rr_net_ge_1.5",
-        0.2655
+        0.2821
       ]
     },
     "GB0": {
       "totals": {
-        "breakout_events": 2105,
-        "retest_in_6_bars": 893,
-        "legal_target": 464,
-        "rr_net_ge_1.5": 90,
-        "fill": 90
+        "breakout_events": 2830,
+        "retest_in_6_bars": 1125,
+        "legal_target": 588,
+        "rr_net_ge_1.5": 116,
+        "fill": 116
       },
       "strictest_step": [
         "legal_target",
         "rr_net_ge_1.5",
-        0.194
+        0.1973
       ]
     }
   }
