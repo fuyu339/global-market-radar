@@ -1,15 +1,15 @@
 {
-  "run_at_utc": "2026-12-21T23:20:00.950913+00:00",
+  "run_at_utc": "2026-12-21T23:42:50.786950+00:00",
   "fetch_status": {
-    "cached": 2,
-    "ok": 18,
-    "fail": 1,
+    "cached": 22,
+    "ok": 13,
+    "fail": 3,
     "deadline": 1
   },
   "clean": [
     {
       "symbol": "EURUSD",
-      "bars": 2759,
+      "bars": 2780,
       "first": "2016-01-04",
       "last": "2026-08-31",
       "invalid_ohlc": 0,
@@ -20,24 +20,19 @@
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 550,
+      "sunday_merged": 555,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
       "expected_weekdays_in_range": 2781,
-      "coverage_vs_weekdays": 0.9921,
-      "gaps_over_4d": 1,
-      "gap_examples": [
-        [
-          "2026-04-30",
-          "2026-06-01",
-          32
-        ]
-      ],
+      "coverage_vs_weekdays": 0.9996,
+      "gaps_over_4d": 0,
+      "gap_examples": [],
       "hour_year_months_present": [
         0,
         1,
         2,
         3,
+        4,
         5,
         6,
         7
@@ -91,9 +86,9 @@
     },
     {
       "symbol": "GBPUSD",
-      "bars": 2693,
+      "bars": 2759,
       "first": "2016-01-04",
-      "last": "2026-04-30",
+      "last": "2026-07-31",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
@@ -102,10 +97,10 @@
         "6": 3
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 536,
+      "sunday_merged": 549,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2694,
+      "expected_weekdays_in_range": 2760,
       "coverage_vs_weekdays": 0.9996,
       "gaps_over_4d": 0,
       "gap_examples": [],
@@ -113,7 +108,10 @@
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5,
+        6
       ],
       "first3": [
         [
@@ -140,33 +138,33 @@
       ],
       "last3": [
         [
-          "2026-04-28",
-          1.35373,
-          1.35409,
-          1.34628,
-          1.35235
+          "2026-07-29",
+          1.32865,
+          1.3387,
+          1.32785,
+          1.33663
         ],
         [
-          "2026-04-29",
-          1.35236,
-          1.35277,
-          1.34574,
-          1.3488
+          "2026-07-30",
+          1.33664,
+          1.34767,
+          1.33326,
+          1.34601
         ],
         [
-          "2026-04-30",
-          1.34882,
-          1.36119,
-          1.34539,
-          1.36017
+          "2026-07-31",
+          1.34601,
+          1.34947,
+          1.34,
+          1.34735
         ]
       ]
     },
     {
       "symbol": "USDJPY",
-      "bars": 2693,
+      "bars": 2736,
       "first": "2016-01-04",
-      "last": "2026-04-30",
+      "last": "2026-06-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
@@ -175,10 +173,10 @@
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 537,
+      "sunday_merged": 546,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2694,
+      "expected_weekdays_in_range": 2737,
       "coverage_vs_weekdays": 0.9996,
       "gaps_over_4d": 0,
       "gap_examples": [],
@@ -186,7 +184,9 @@
         0,
         1,
         2,
-        3
+        3,
+        4,
+        5
       ],
       "first3": [
         [
@@ -213,33 +213,33 @@
       ],
       "last3": [
         [
-          "2026-04-28",
-          159.365,
-          159.787,
-          158.96,
-          159.557
+          "2026-06-26",
+          161.803,
+          161.847,
+          161.531,
+          161.692
         ],
         [
-          "2026-04-29",
-          159.557,
-          160.474,
-          159.516,
-          160.199
+          "2026-06-29",
+          161.676,
+          161.982,
+          161.675,
+          161.924
         ],
         [
-          "2026-04-30",
-          160.198,
-          160.723,
-          155.554,
-          156.989
+          "2026-06-30",
+          161.923,
+          162.67,
+          161.923,
+          162.634
         ]
       ]
     },
     {
       "symbol": "AUDUSD",
-      "bars": 2649,
+      "bars": 2693,
       "first": "2016-01-04",
-      "last": "2026-03-31",
+      "last": "2026-05-31",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
@@ -248,22 +248,24 @@
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 529,
-      "sunday_unmerged": 0,
+      "sunday_merged": 537,
+      "sunday_unmerged": 1,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2672,
-      "coverage_vs_weekdays": 0.9914,
+      "expected_weekdays_in_range": 2715,
+      "coverage_vs_weekdays": 0.9919,
       "gaps_over_4d": 1,
       "gap_examples": [
         [
-          "2025-12-31",
-          "2026-02-02",
-          33
+          "2026-03-31",
+          "2026-05-01",
+          31
         ]
       ],
       "hour_year_months_present": [
+        0,
         1,
-        2
+        2,
+        4
       ],
       "first3": [
         [
@@ -290,33 +292,33 @@
       ],
       "last3": [
         [
-          "2026-03-27",
-          0.68857,
-          0.69118,
-          0.68638,
-          0.68711
+          "2026-05-28",
+          0.71324,
+          0.71695,
+          0.70973,
+          0.71628
         ],
         [
-          "2026-03-30",
-          0.68651,
-          0.68738,
-          0.68329,
-          0.68449
+          "2026-05-29",
+          0.71629,
+          0.72001,
+          0.71487,
+          0.71808
         ],
         [
-          "2026-03-31",
-          0.6845,
-          0.6921,
-          0.68337,
-          0.692
+          "2026-05-31",
+          0.71689,
+          0.71834,
+          0.71688,
+          0.71797
         ]
       ]
     },
     {
       "symbol": "EURGBP",
-      "bars": 2671,
+      "bars": 2714,
       "first": "2016-01-04",
-      "last": "2026-03-31",
+      "last": "2026-06-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
@@ -325,17 +327,25 @@
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 533,
+      "sunday_merged": 542,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2672,
-      "coverage_vs_weekdays": 0.9996,
-      "gaps_over_4d": 0,
-      "gap_examples": [],
+      "expected_weekdays_in_range": 2737,
+      "coverage_vs_weekdays": 0.9916,
+      "gaps_over_4d": 1,
+      "gap_examples": [
+        [
+          "2026-03-31",
+          "2026-05-01",
+          31
+        ]
+      ],
       "hour_year_months_present": [
         0,
         1,
-        2
+        2,
+        4,
+        5
       ],
       "first3": [
         [
@@ -362,33 +372,33 @@
       ],
       "last3": [
         [
-          "2026-03-27",
-          0.86493,
-          0.86788,
-          0.86469,
-          0.86751
+          "2026-06-26",
+          0.86151,
+          0.86513,
+          0.86105,
+          0.86229
         ],
         [
-          "2026-03-30",
-          0.86712,
-          0.86981,
-          0.86641,
-          0.86971
+          "2026-06-29",
+          0.86142,
+          0.86321,
+          0.86107,
+          0.86156
         ],
         [
-          "2026-03-31",
-          0.86973,
-          0.87424,
-          0.86759,
-          0.8739
+          "2026-06-30",
+          0.86157,
+          0.86241,
+          0.86044,
+          0.86132
         ]
       ]
     },
     {
       "symbol": "XAUUSD",
-      "bars": 2659,
+      "bars": 2723,
       "first": "2016-01-04",
-      "last": "2026-03-31",
+      "last": "2026-06-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
@@ -397,17 +407,20 @@
         "6": 8
       },
       "weekday_flat_dropped(holidays)": 14,
-      "sunday_merged": 527,
+      "sunday_merged": 540,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2672,
-      "coverage_vs_weekdays": 0.9951,
+      "expected_weekdays_in_range": 2737,
+      "coverage_vs_weekdays": 0.9949,
       "gaps_over_4d": 0,
       "gap_examples": [],
       "hour_year_months_present": [
         0,
         1,
-        2
+        2,
+        3,
+        4,
+        5
       ],
       "first3": [
         [
@@ -434,25 +447,25 @@
       ],
       "last3": [
         [
-          "2026-03-27",
-          4404.775,
-          4554.965,
-          4375.235,
-          4492.375
+          "2026-06-26",
+          4014.205,
+          4095.795,
+          3982.635,
+          4087.915
         ],
         [
-          "2026-03-30",
-          4491.518,
-          4580.465,
-          4417.665,
-          4513.325
+          "2026-06-29",
+          4086.298,
+          4086.298,
+          3999.918,
+          4014.645
         ],
         [
-          "2026-03-31",
-          4513.375,
-          4699.825,
-          4482.115,
-          4696.065
+          "2026-06-30",
+          4014.605,
+          4063.205,
+          3941.528,
+          4005.485
         ]
       ]
     }
