@@ -9,7 +9,7 @@ permissions:
 jobs:
   clean:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -26,7 +26,7 @@ jobs:
             duka-cache-
 
       - name: Fetch hourly files, cross-check, build clean D1
-        timeout-minutes: 22
+        timeout-minutes: 75
         continue-on-error: true
         run: python -u scripts/duka_hourly.py
 
