@@ -2,7 +2,7 @@
   "manifest": {
     "snapshot_id": "snap-2026-07-31",
     "cutoff": "2026-07-31",
-    "built_at_utc": "2026-12-22T07:38:32.760441+00:00",
+    "built_at_utc": "2026-12-22T08:12:23.419689+00:00",
     "hashes": {
       "EURUSD": {
         "sha256": "bf796593874a9c54347284de206b381fd39b30dfa9078108f7376cd90712f39f",
@@ -27,10 +27,6 @@
       "XAUUSD": {
         "sha256": "97965b72522cbcb67cc70aa38944e24af45138aaa539cc5cebac475a3015ce53",
         "bars": 2746
-      },
-      "510300": {
-        "sha256": "02cc63bd4056ac27460ba4850dc3a5bc12eabd6867e0f5fa03b5464db6f34382",
-        "bars": 3446
       }
     }
   },
@@ -145,57 +141,19 @@
     },
     {
       "id": "510300",
-      "name": "沪深300ETF华泰柏瑞",
-      "official_name": "沪深300ETF华泰柏瑞",
-      "cls": "ETF",
-      "bars": 3446,
-      "holdout_bars": 96,
-      "first": "2012-05-28",
-      "last": "2026-07-31",
-      "invalid": 0,
-      "dup": 0,
-      "gaps_over_4d": 57,
-      "gap_examples_over_10d": [
-        [
-          "2020-01-23",
-          "2020-02-03",
-          11
-        ],
-        [
-          "2023-09-28",
-          "2023-10-09",
-          11
-        ],
-        [
-          "2024-02-08",
-          "2024-02-19",
-          11
-        ],
-        [
-          "2026-02-13",
-          "2026-02-24",
-          11
-        ]
-      ],
-      "coverage_vs_weekdays": null,
-      "avg_turnover_20d_cny": 6915548308,
-      "grade": "A",
-      "info": {
-        "dropped_incomplete_bars": 0,
-        "missing_in_adjusted": 0
-      }
+      "error": "download failed: Remote end closed connection without response"
     },
     {
       "id": "159915",
-      "error": "download failed"
+      "error": "download failed: Remote end closed connection without response"
     },
     {
       "id": "512480",
-      "error": "download failed"
+      "error": "download failed: Remote end closed connection without response"
     },
     {
       "id": "513100",
-      "error": "download failed"
+      "error": "download failed: Remote end closed connection without response"
     }
   ]
 }

@@ -1,0 +1,474 @@
+{
+  "run_at_utc": "2026-12-22T08:26:09.414408+00:00",
+  "split": {
+    "train_end": "2022-05-08",
+    "valid_end": "2024-06-18"
+  },
+  "instruments": {
+    "EURUSD": {
+      "funnel": {
+        "PA0": {
+          "bars": 2505,
+          "touch_intact_zone": 967,
+          "pattern": 112,
+          "legal_target": 99,
+          "rr_net_ge_1.5": 24,
+          "order": 24,
+          "fill_in_3_bars": 23
+        },
+        "GR0": {
+          "bars": 2505,
+          "touch_intact_zone": 967,
+          "guard_close": 305,
+          "legal_target": 263,
+          "rr_net_ge_1.5": 92,
+          "fill": 92
+        },
+        "GB0": {
+          "breakout_events": 280,
+          "retest_in_6_bars": 116,
+          "legal_target": 63,
+          "rr_net_ge_1.5": 6,
+          "fill": 6
+        }
+      },
+      "extra": {
+        "PA0_pin_only": 40,
+        "PA0_eng_only": 71,
+        "PA0_no_target": 13,
+        "PA0_both": 1
+      },
+      "info": {
+        "zones": 1088,
+        "bars": 2759
+      },
+      "years": 9.6,
+      "fills_dedup": {
+        "PA0": 18,
+        "GR0": 66,
+        "GB0": 6
+      },
+      "per_year": {
+        "PA0": 1.87,
+        "GR0": 6.87,
+        "GB0": 0.62
+      }
+    },
+    "GBPUSD": {
+      "funnel": {
+        "PA0": {
+          "bars": 2505,
+          "touch_intact_zone": 1061,
+          "pattern": 120,
+          "legal_target": 91,
+          "rr_net_ge_1.5": 18,
+          "order": 18,
+          "fill_in_3_bars": 16
+        },
+        "GR0": {
+          "bars": 2505,
+          "touch_intact_zone": 1061,
+          "guard_close": 338,
+          "legal_target": 278,
+          "rr_net_ge_1.5": 73,
+          "fill": 73
+        },
+        "GB0": {
+          "breakout_events": 315,
+          "retest_in_6_bars": 124,
+          "legal_target": 73,
+          "rr_net_ge_1.5": 13,
+          "fill": 13
+        }
+      },
+      "extra": {
+        "PA0_pin_only": 49,
+        "PA0_no_target": 29,
+        "PA0_eng_only": 70,
+        "PA0_both": 1
+      },
+      "info": {
+        "zones": 1147,
+        "bars": 2759
+      },
+      "years": 9.6,
+      "fills_dedup": {
+        "PA0": 13,
+        "GR0": 54,
+        "GB0": 12
+      },
+      "per_year": {
+        "PA0": 1.35,
+        "GR0": 5.62,
+        "GB0": 1.25
+      }
+    },
+    "USDJPY": {
+      "funnel": {
+        "PA0": {
+          "bars": 2505,
+          "touch_intact_zone": 1033,
+          "pattern": 130,
+          "legal_target": 106,
+          "rr_net_ge_1.5": 33,
+          "order": 33,
+          "fill_in_3_bars": 28
+        },
+        "GR0": {
+          "bars": 2505,
+          "touch_intact_zone": 1033,
+          "guard_close": 271,
+          "legal_target": 237,
+          "rr_net_ge_1.5": 64,
+          "fill": 64
+        },
+        "GB0": {
+          "breakout_events": 294,
+          "retest_in_6_bars": 122,
+          "legal_target": 58,
+          "rr_net_ge_1.5": 14,
+          "fill": 14
+        }
+      },
+      "extra": {
+        "PA0_eng_only": 80,
+        "PA0_pin_only": 50,
+        "PA0_no_target": 24
+      },
+      "info": {
+        "zones": 907,
+        "bars": 2759
+      },
+      "years": 9.6,
+      "fills_dedup": {
+        "PA0": 25,
+        "GR0": 47,
+        "GB0": 11
+      },
+      "per_year": {
+        "PA0": 2.6,
+        "GR0": 4.89,
+        "GB0": 1.15
+      }
+    },
+    "AUDUSD": {
+      "funnel": {
+        "PA0": {
+          "bars": 2505,
+          "touch_intact_zone": 1202,
+          "pattern": 166,
+          "legal_target": 140,
+          "rr_net_ge_1.5": 40,
+          "order": 40,
+          "fill_in_3_bars": 33
+        },
+        "GR0": {
+          "bars": 2505,
+          "touch_intact_zone": 1202,
+          "guard_close": 365,
+          "legal_target": 315,
+          "rr_net_ge_1.5": 72,
+          "fill": 72
+        },
+        "GB0": {
+          "breakout_events": 303,
+          "retest_in_6_bars": 144,
+          "legal_target": 78,
+          "rr_net_ge_1.5": 24,
+          "fill": 24
+        }
+      },
+      "extra": {
+        "PA0_eng_only": 107,
+        "PA0_pin_only": 58,
+        "PA0_no_target": 26,
+        "PA0_both": 1
+      },
+      "info": {
+        "zones": 1224,
+        "bars": 2759
+      },
+      "years": 9.6,
+      "fills_dedup": {
+        "PA0": 29,
+        "GR0": 53,
+        "GB0": 20
+      },
+      "per_year": {
+        "PA0": 3.02,
+        "GR0": 5.52,
+        "GB0": 2.08
+      }
+    },
+    "EURGBP": {
+      "funnel": {
+        "PA0": {
+          "bars": 2505,
+          "touch_intact_zone": 1381,
+          "pattern": 159,
+          "legal_target": 148,
+          "rr_net_ge_1.5": 25,
+          "order": 25,
+          "fill_in_3_bars": 18
+        },
+        "GR0": {
+          "bars": 2505,
+          "touch_intact_zone": 1381,
+          "guard_close": 395,
+          "legal_target": 357,
+          "rr_net_ge_1.5": 71,
+          "fill": 71
+        },
+        "GB0": {
+          "breakout_events": 347,
+          "retest_in_6_bars": 162,
+          "legal_target": 93,
+          "rr_net_ge_1.5": 11,
+          "fill": 11
+        }
+      },
+      "extra": {
+        "PA0_pin_only": 51,
+        "PA0_eng_only": 107,
+        "PA0_no_target": 11,
+        "PA0_both": 1
+      },
+      "info": {
+        "zones": 1388,
+        "bars": 2759
+      },
+      "years": 9.6,
+      "fills_dedup": {
+        "PA0": 17,
+        "GR0": 58,
+        "GB0": 9
+      },
+      "per_year": {
+        "PA0": 1.77,
+        "GR0": 6.04,
+        "GB0": 0.94
+      }
+    },
+    "XAUUSD": {
+      "funnel": {
+        "PA0": {
+          "bars": 2492,
+          "touch_intact_zone": 939,
+          "pattern": 122,
+          "legal_target": 110,
+          "rr_net_ge_1.5": 24,
+          "order": 24,
+          "fill_in_3_bars": 20
+        },
+        "GR0": {
+          "bars": 2492,
+          "touch_intact_zone": 939,
+          "guard_close": 276,
+          "legal_target": 242,
+          "rr_net_ge_1.5": 75,
+          "fill": 75
+        },
+        "GB0": {
+          "breakout_events": 241,
+          "retest_in_6_bars": 109,
+          "legal_target": 49,
+          "rr_net_ge_1.5": 12,
+          "fill": 12
+        }
+      },
+      "extra": {
+        "PA0_pin_only": 54,
+        "PA0_no_target": 12,
+        "PA0_eng_only": 68
+      },
+      "info": {
+        "zones": 910,
+        "bars": 2746
+      },
+      "years": 9.6,
+      "fills_dedup": {
+        "PA0": 19,
+        "GR0": 56,
+        "GB0": 11
+      },
+      "per_year": {
+        "PA0": 1.98,
+        "GR0": 5.83,
+        "GB0": 1.15
+      }
+    }
+  },
+  "summary": {
+    "PA0": {
+      "all": {
+        "N": 121,
+        "clusters": 83,
+        "N_eff": 83,
+        "N_eff_A": 83,
+        "N_eff_B": 106.4
+      },
+      "train": {
+        "N": 66,
+        "clusters": 46,
+        "N_eff": 46,
+        "N_eff_A": 46,
+        "N_eff_B": 58.4
+      },
+      "valid": {
+        "N": 28,
+        "clusters": 18,
+        "N_eff": 18,
+        "N_eff_A": 18,
+        "N_eff_B": 24.0
+      },
+      "oos": {
+        "N": 27,
+        "clusters": 19,
+        "N_eff": 19,
+        "N_eff_A": 19,
+        "N_eff_B": 24.0
+      },
+      "verdict": "INSUFFICIENT (below floor; max grade INCONCLUSIVE)"
+    },
+    "GR0": {
+      "all": {
+        "N": 334,
+        "clusters": 146,
+        "N_eff": 146,
+        "N_eff_A": 146,
+        "N_eff_B": 240.9
+      },
+      "train": {
+        "N": 182,
+        "clusters": 84,
+        "N_eff": 84,
+        "N_eff_A": 84,
+        "N_eff_B": 134.8
+      },
+      "valid": {
+        "N": 77,
+        "clusters": 32,
+        "N_eff": 32,
+        "N_eff_A": 32,
+        "N_eff_B": 54.2
+      },
+      "oos": {
+        "N": 75,
+        "clusters": 30,
+        "N_eff": 30,
+        "N_eff_A": 30,
+        "N_eff_B": 51.7
+      },
+      "verdict": "FEASIBLE (meets ideal targets)"
+    },
+    "GB0": {
+      "all": {
+        "N": 69,
+        "clusters": 53,
+        "N_eff": 53,
+        "N_eff_A": 53,
+        "N_eff_B": 63.3
+      },
+      "train": {
+        "N": 32,
+        "clusters": 24,
+        "N_eff": 24,
+        "N_eff_A": 24,
+        "N_eff_B": 29.1
+      },
+      "valid": {
+        "N": 25,
+        "clusters": 18,
+        "N_eff": 18,
+        "N_eff_A": 18,
+        "N_eff_B": 22.4
+      },
+      "oos": {
+        "N": 12,
+        "clusters": 11,
+        "N_eff": 11,
+        "N_eff_A": 11,
+        "N_eff_B": 11.7
+      },
+      "verdict": "INSUFFICIENT (below floor; max grade INCONCLUSIVE)"
+    },
+    "OR": {
+      "all": {
+        "N": 450,
+        "clusters": 162,
+        "N_eff": 162,
+        "N_eff_A": 162,
+        "N_eff_B": 293.5
+      },
+      "train": {
+        "N": 242,
+        "clusters": 94,
+        "N_eff": 94,
+        "N_eff_A": 94,
+        "N_eff_B": 164.4
+      },
+      "valid": {
+        "N": 112,
+        "clusters": 35,
+        "N_eff": 35,
+        "N_eff_A": 35,
+        "N_eff_B": 67.5
+      },
+      "oos": {
+        "N": 96,
+        "clusters": 34,
+        "N_eff": 34,
+        "N_eff_A": 34,
+        "N_eff_B": 62.1
+      },
+      "verdict": "FEASIBLE (meets ideal targets)"
+    }
+  },
+  "strict": {
+    "PA0": {
+      "totals": {
+        "bars": 15017,
+        "touch_intact_zone": 6583,
+        "pattern": 809,
+        "legal_target": 694,
+        "rr_net_ge_1.5": 164,
+        "order": 164,
+        "fill_in_3_bars": 138
+      },
+      "strictest_step": [
+        "touch_intact_zone",
+        "pattern",
+        0.1229
+      ]
+    },
+    "GR0": {
+      "totals": {
+        "bars": 15017,
+        "touch_intact_zone": 6583,
+        "guard_close": 1950,
+        "legal_target": 1692,
+        "rr_net_ge_1.5": 447,
+        "fill": 447
+      },
+      "strictest_step": [
+        "legal_target",
+        "rr_net_ge_1.5",
+        0.2642
+      ]
+    },
+    "GB0": {
+      "totals": {
+        "breakout_events": 1780,
+        "retest_in_6_bars": 777,
+        "legal_target": 414,
+        "rr_net_ge_1.5": 80,
+        "fill": 80
+      },
+      "strictest_step": [
+        "legal_target",
+        "rr_net_ge_1.5",
+        0.1932
+      ]
+    }
+  }
+}
