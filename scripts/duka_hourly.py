@@ -167,10 +167,13 @@ def stats(sym, clean, dropped, merged, unmerged, sat_nonflat, hour_months):
 
 
 def main():
+    D.BUDGET_SEC = 3600
+    D.SLEEP_BETWEEN = 5
+    D.BACKOFF = [20, 60, 120]
     now = dt.datetime.now(UTC)
     today = now.date()
     plan = [(s, HOUR_YEAR, m) for m in range(12) for s, _ in SYMS]
-    plan += [(s, VALID_YEAR, m) for s in VALID_SYMS for m in range(12)]
+    plan += [(s, VALID_YEAR, m) for s in VALID_SYMS for m in (0, 6, 11)]
     fstat = collections.Counter()
     for sym, y, m in plan:
         st = D.fetch(hour_url(sym, y, m), hour_path(sym, y, m))
