@@ -14,14 +14,14 @@ import urllib.request
 
 UA = {"User-Agent": "Mozilla/5.0 (research data fetch)"}
 T0 = time.time()
-BUDGET_SEC = 1020
-SLEEP_BETWEEN = 2.5
-BACKOFF = [10, 30, 60]
+BUDGET_SEC = 3300
+SLEEP_BETWEEN = 4
+BACKOFF = [20, 60, 120]
 CACHE = "cache/duka"
 OUT = "results/probe"
 SYMS = [("EURUSD", (0.5, 2.0)), ("GBPUSD", (0.8, 2.2)), ("USDJPY", (50.0, 200.0)),
         ("AUDUSD", (0.4, 1.2)), ("EURGBP", (0.5, 1.2)), ("XAUUSD", (500.0, 6000.0))]
-YEARS = list(range(2016, 2026))
+YEARS = list(range(2010, 2026))
 BASE = "https://datafeed.dukascopy.com/datafeed/"
 
 
