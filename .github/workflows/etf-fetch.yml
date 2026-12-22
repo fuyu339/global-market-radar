@@ -7,9 +7,9 @@ permissions:
   contents: write
 
 jobs:
-  fetch:
+  job:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 130
     steps:
       - uses: actions/checkout@v4
 
@@ -17,8 +17,8 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Restore dataset cache
-        uses: actions/cache@v4
+      - name: Restore cache cache/data
+        uses: actions/cache/restore@v4
         with:
           path: cache/data
           key: data-cache-${{ github.run_id }}
@@ -26,15 +26,26 @@ jobs:
             data-cache-
 
       - name: Slow Eastmoney download
-        timeout-minutes: 100
+        timeout-minutes: 110
         continue-on-error: true
         run: python -u scripts/etf_fetch_em.py
 
-      - name: Commit status only
+      - name: Save cache cache/data (always)
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: cache/data
+          key: data-cache-${{ github.run_id }}
+
+      - name: Commit summaries (retry on conflicts)
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add results/probe
           git commit -m "etf fetch status" || echo "nothing to commit"
-          git push
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push && break
+            echo "push retry $i"; sleep $((i*8))
+          done
