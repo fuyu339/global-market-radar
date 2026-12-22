@@ -1,0 +1,201 @@
+{
+  "manifest": {
+    "snapshot_id": "snap-2026-07-31",
+    "cutoff": "2026-07-31",
+    "built_at_utc": "2026-12-22T07:38:32.760441+00:00",
+    "hashes": {
+      "EURUSD": {
+        "sha256": "bf796593874a9c54347284de206b381fd39b30dfa9078108f7376cd90712f39f",
+        "bars": 2759
+      },
+      "GBPUSD": {
+        "sha256": "5a922b469e39286ddcff879ecf18d57f05fe4533ebe03013c43ab852e44e64cf",
+        "bars": 2759
+      },
+      "USDJPY": {
+        "sha256": "76a5fa6d9debe3878555e7e9fd6be9331ab9d5d964f9eebec0a560895ca946fd",
+        "bars": 2759
+      },
+      "AUDUSD": {
+        "sha256": "582c78cec7cf9f74e2e2eca1d6c0d5e1d797c268b2da3c9289dcb50d1ec01c54",
+        "bars": 2759
+      },
+      "EURGBP": {
+        "sha256": "fc324971a1219e3896696ec2dd260308875002869564889c2f7e216466f1af15",
+        "bars": 2759
+      },
+      "XAUUSD": {
+        "sha256": "97965b72522cbcb67cc70aa38944e24af45138aaa539cc5cebac475a3015ce53",
+        "bars": 2746
+      },
+      "510300": {
+        "sha256": "02cc63bd4056ac27460ba4850dc3a5bc12eabd6867e0f5fa03b5464db6f34382",
+        "bars": 3446
+      }
+    }
+  },
+  "report": [
+    {
+      "id": "EURUSD",
+      "name": "EUR/USD",
+      "official_name": null,
+      "cls": "FX",
+      "bars": 2759,
+      "holdout_bars": 86,
+      "first": "2016-01-04",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 0,
+      "gap_examples_over_10d": [],
+      "coverage_vs_weekdays": 0.9996,
+      "avg_turnover_20d_cny": null,
+      "grade": "A",
+      "info": {}
+    },
+    {
+      "id": "GBPUSD",
+      "name": "GBP/USD",
+      "official_name": null,
+      "cls": "FX",
+      "bars": 2759,
+      "holdout_bars": 86,
+      "first": "2016-01-04",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 0,
+      "gap_examples_over_10d": [],
+      "coverage_vs_weekdays": 0.9996,
+      "avg_turnover_20d_cny": null,
+      "grade": "A",
+      "info": {}
+    },
+    {
+      "id": "USDJPY",
+      "name": "USD/JPY",
+      "official_name": null,
+      "cls": "FX",
+      "bars": 2759,
+      "holdout_bars": 86,
+      "first": "2016-01-04",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 0,
+      "gap_examples_over_10d": [],
+      "coverage_vs_weekdays": 0.9996,
+      "avg_turnover_20d_cny": null,
+      "grade": "A",
+      "info": {}
+    },
+    {
+      "id": "AUDUSD",
+      "name": "AUD/USD",
+      "official_name": null,
+      "cls": "FX",
+      "bars": 2759,
+      "holdout_bars": 86,
+      "first": "2016-01-04",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 0,
+      "gap_examples_over_10d": [],
+      "coverage_vs_weekdays": 0.9996,
+      "avg_turnover_20d_cny": null,
+      "grade": "A",
+      "info": {}
+    },
+    {
+      "id": "EURGBP",
+      "name": "EUR/GBP",
+      "official_name": null,
+      "cls": "FX",
+      "bars": 2759,
+      "holdout_bars": 86,
+      "first": "2016-01-04",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 0,
+      "gap_examples_over_10d": [],
+      "coverage_vs_weekdays": 0.9996,
+      "avg_turnover_20d_cny": null,
+      "grade": "A",
+      "info": {}
+    },
+    {
+      "id": "XAUUSD",
+      "name": "XAU/USD",
+      "official_name": null,
+      "cls": "METAL",
+      "bars": 2746,
+      "holdout_bars": 86,
+      "first": "2016-01-04",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 0,
+      "gap_examples_over_10d": [],
+      "coverage_vs_weekdays": 0.9949,
+      "avg_turnover_20d_cny": null,
+      "grade": "A",
+      "info": {}
+    },
+    {
+      "id": "510300",
+      "name": "沪深300ETF华泰柏瑞",
+      "official_name": "沪深300ETF华泰柏瑞",
+      "cls": "ETF",
+      "bars": 3446,
+      "holdout_bars": 96,
+      "first": "2012-05-28",
+      "last": "2026-07-31",
+      "invalid": 0,
+      "dup": 0,
+      "gaps_over_4d": 57,
+      "gap_examples_over_10d": [
+        [
+          "2020-01-23",
+          "2020-02-03",
+          11
+        ],
+        [
+          "2023-09-28",
+          "2023-10-09",
+          11
+        ],
+        [
+          "2024-02-08",
+          "2024-02-19",
+          11
+        ],
+        [
+          "2026-02-13",
+          "2026-02-24",
+          11
+        ]
+      ],
+      "coverage_vs_weekdays": null,
+      "avg_turnover_20d_cny": 6915548308,
+      "grade": "A",
+      "info": {
+        "dropped_incomplete_bars": 0,
+        "missing_in_adjusted": 0
+      }
+    },
+    {
+      "id": "159915",
+      "error": "download failed"
+    },
+    {
+      "id": "512480",
+      "error": "download failed"
+    },
+    {
+      "id": "513100",
+      "error": "download failed"
+    }
+  ]
+}
