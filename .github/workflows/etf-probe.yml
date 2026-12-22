@@ -1,0 +1,31 @@
+name: etf-probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Probe ETF sources
+        continue-on-error: true
+        run: python -u scripts/etf_probe.py
+
+      - name: Commit summary only
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/probe
+          git commit -m "etf source probe" || echo "nothing to commit"
+          git push
