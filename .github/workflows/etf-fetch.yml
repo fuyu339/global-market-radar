@@ -1,0 +1,40 @@
+name: etf-fetch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Restore dataset cache
+        uses: actions/cache@v4
+        with:
+          path: cache/data
+          key: data-cache-${{ github.run_id }}
+          restore-keys: |
+            data-cache-
+
+      - name: Slow Eastmoney download
+        timeout-minutes: 100
+        continue-on-error: true
+        run: python -u scripts/etf_fetch_em.py
+
+      - name: Commit status only
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/probe
+          git commit -m "etf fetch status" || echo "nothing to commit"
+          git push
