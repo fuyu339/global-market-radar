@@ -1,7 +1,7 @@
 # Research dataset report
 
 Snapshot: snap-2026-07-31 (cutoff 2026-07-31)
-Built at (UTC): 2026-12-23T08:45:19.168549+00:00
+Built at (UTC): 2026-12-23T08:47:50.421255+00:00
 Bars after the cutoff are stored as HOLDOUT and must not be inspected until rules are frozen.
 
 | ID | Name | Class | Bars | Holdout | First | Last | Invalid | Dup | Gaps>4d | Coverage | Avg turnover 20d (CNY) | Grade |
