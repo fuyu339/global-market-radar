@@ -1,17 +1,17 @@
 # Research dataset report
 
 Snapshot: snap-2026-07-31 (cutoff 2026-07-31)
-Built at (UTC): 2026-12-23T02:57:14.476384+00:00
+Built at (UTC): 2026-12-23T03:10:09.403260+00:00
 Bars after the cutoff are stored as HOLDOUT and must not be inspected until rules are frozen.
 
 | ID | Name | Class | Bars | Holdout | First | Last | Invalid | Dup | Gaps>4d | Coverage | Avg turnover 20d (CNY) | Grade |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EURUSD | EUR/USD | FX | 2759 | 86 | 2016-01-04 | 2026-07-31 | 0 | 0 | 0 | 0.9996 | None | A |
-| GBPUSD | GBP/USD | FX | 2759 | 86 | 2016-01-04 | 2026-07-31 | 0 | 0 | 0 | 0.9996 | None | A |
-| USDJPY | USD/JPY | FX | 2759 | 86 | 2016-01-04 | 2026-07-31 | 0 | 0 | 0 | 0.9996 | None | A |
-| AUDUSD | AUD/USD | FX | 2759 | 86 | 2016-01-04 | 2026-07-31 | 0 | 0 | 0 | 0.9996 | None | A |
-| EURGBP | EUR/GBP | FX | 2759 | 86 | 2016-01-04 | 2026-07-31 | 0 | 0 | 0 | 0.9996 | None | A |
-| XAUUSD | XAU/USD | METAL | 2746 | 86 | 2016-01-04 | 2026-07-31 | 0 | 0 | 0 | 0.9949 | None | A |
+| EURUSD | EUR/USD | FX | 4324 | 86 | 2010-01-01 | 2026-07-31 | 0 | 0 | 0 | 0.9995 | None | A |
+| GBPUSD | GBP/USD | FX | 4324 | 86 | 2010-01-01 | 2026-07-31 | 0 | 0 | 0 | 0.9995 | None | A |
+| USDJPY | USD/JPY | FX | 4324 | 86 | 2010-01-01 | 2026-07-31 | 0 | 0 | 0 | 0.9995 | None | A |
+| AUDUSD | AUD/USD | FX | 4324 | 86 | 2010-01-01 | 2026-07-31 | 0 | 0 | 0 | 0.9995 | None | A |
+| EURGBP | EUR/GBP | FX | 4063 | 86 | 2010-01-01 | 2026-07-31 | 0 | 0 | 1 | 0.9392 | None | A |
+| XAUUSD | XAU/USD | METAL | 4045 | 86 | 2011-01-03 | 2026-07-31 | 0 | 0 | 0 | 0.9951 | None | A |
 | 510300 | 沪深300ETF华泰柏瑞 | ETF | 3446 | 96 | 2012-05-28 | 2026-07-31 | 0 | 0 | 57 | None | 6915548308 | S |
 | 159915 | 159915 | ETF | 3554 | 96 | 2011-12-09 | 2026-07-31 | 0 | 0 | 61 | None | None | A |
 | 512480 | 512480 | ETF | 1732 | 96 | 2019-06-12 | 2026-07-31 | 0 | 0 | 28 | None | None | A |

@@ -1,300 +1,301 @@
 {
-  "run_at_utc": "2026-12-22T21:42:38.467300+00:00",
+  "run_at_utc": "2026-12-23T03:10:35.821180+00:00",
   "split": {
-    "train_end": "2020-09-20",
-    "valid_end": "2023-08-26"
+    "train_end": "2019-12-13",
+    "valid_end": "2023-04-07"
   },
   "instruments": {
     "EURUSD": {
       "funnel": {
         "PA0": {
-          "bars": 2505,
-          "touch_intact_zone": 967,
-          "pattern": 112,
-          "legal_target": 99,
-          "rr_net_ge_1.5": 24,
-          "order": 24,
-          "fill_in_3_bars": 23
+          "bars": 4070,
+          "touch_intact_zone": 1590,
+          "pattern": 191,
+          "legal_target": 168,
+          "rr_net_ge_1.5": 38,
+          "order": 38,
+          "fill_in_3_bars": 37
         },
         "GR0": {
-          "bars": 2505,
-          "touch_intact_zone": 967,
-          "guard_close": 305,
-          "legal_target": 263,
-          "rr_net_ge_1.5": 92,
-          "fill": 92
+          "bars": 4070,
+          "touch_intact_zone": 1590,
+          "guard_close": 492,
+          "legal_target": 420,
+          "rr_net_ge_1.5": 138,
+          "fill": 138
         },
         "GB0": {
-          "breakout_events": 280,
-          "retest_in_6_bars": 116,
-          "legal_target": 63,
-          "rr_net_ge_1.5": 6,
-          "fill": 6
+          "breakout_events": 439,
+          "retest_in_6_bars": 190,
+          "legal_target": 112,
+          "rr_net_ge_1.5": 15,
+          "fill": 15
         }
       },
       "extra": {
-        "PA0_pin_only": 40,
-        "PA0_eng_only": 71,
-        "PA0_no_target": 13,
+        "PA0_eng_only": 122,
+        "PA0_pin_only": 68,
+        "PA0_no_target": 23,
         "PA0_both": 1
       },
       "info": {
-        "zones": 1088,
-        "bars": 2759
+        "zones": 1640,
+        "bars": 4324
       },
-      "years": 9.6,
+      "years": 15.61,
       "fills_dedup": {
-        "PA0": 18,
-        "GR0": 66,
-        "GB0": 6
+        "PA0": 31,
+        "GR0": 100,
+        "GB0": 15
       },
       "per_year": {
-        "PA0": 1.87,
-        "GR0": 6.87,
-        "GB0": 0.62
+        "PA0": 1.99,
+        "GR0": 6.41,
+        "GB0": 0.96
       }
     },
     "GBPUSD": {
       "funnel": {
         "PA0": {
-          "bars": 2505,
-          "touch_intact_zone": 1061,
-          "pattern": 120,
-          "legal_target": 91,
-          "rr_net_ge_1.5": 18,
-          "order": 18,
-          "fill_in_3_bars": 16
+          "bars": 4070,
+          "touch_intact_zone": 1690,
+          "pattern": 204,
+          "legal_target": 167,
+          "rr_net_ge_1.5": 37,
+          "order": 37,
+          "fill_in_3_bars": 33
         },
         "GR0": {
-          "bars": 2505,
-          "touch_intact_zone": 1061,
-          "guard_close": 338,
-          "legal_target": 278,
-          "rr_net_ge_1.5": 73,
-          "fill": 73
+          "bars": 4070,
+          "touch_intact_zone": 1690,
+          "guard_close": 511,
+          "legal_target": 426,
+          "rr_net_ge_1.5": 115,
+          "fill": 115
         },
         "GB0": {
-          "breakout_events": 315,
-          "retest_in_6_bars": 124,
-          "legal_target": 73,
-          "rr_net_ge_1.5": 13,
-          "fill": 13
+          "breakout_events": 498,
+          "retest_in_6_bars": 208,
+          "legal_target": 112,
+          "rr_net_ge_1.5": 16,
+          "fill": 16
         }
       },
       "extra": {
-        "PA0_pin_only": 49,
-        "PA0_no_target": 29,
-        "PA0_eng_only": 70,
-        "PA0_both": 1
+        "PA0_both": 2,
+        "PA0_pin_only": 78,
+        "PA0_eng_only": 124,
+        "PA0_no_target": 37
       },
       "info": {
-        "zones": 1147,
-        "bars": 2759
+        "zones": 1667,
+        "bars": 4324
       },
-      "years": 9.6,
+      "years": 15.61,
       "fills_dedup": {
-        "PA0": 13,
-        "GR0": 54,
-        "GB0": 12
+        "PA0": 29,
+        "GR0": 83,
+        "GB0": 15
       },
       "per_year": {
-        "PA0": 1.35,
-        "GR0": 5.62,
-        "GB0": 1.25
+        "PA0": 1.86,
+        "GR0": 5.32,
+        "GB0": 0.96
       }
     },
     "USDJPY": {
       "funnel": {
         "PA0": {
-          "bars": 2505,
-          "touch_intact_zone": 1033,
-          "pattern": 130,
-          "legal_target": 106,
-          "rr_net_ge_1.5": 33,
-          "order": 33,
-          "fill_in_3_bars": 28
+          "bars": 4070,
+          "touch_intact_zone": 1688,
+          "pattern": 222,
+          "legal_target": 184,
+          "rr_net_ge_1.5": 49,
+          "order": 49,
+          "fill_in_3_bars": 43
         },
         "GR0": {
-          "bars": 2505,
-          "touch_intact_zone": 1033,
-          "guard_close": 271,
-          "legal_target": 237,
-          "rr_net_ge_1.5": 64,
-          "fill": 64
+          "bars": 4070,
+          "touch_intact_zone": 1688,
+          "guard_close": 458,
+          "legal_target": 401,
+          "rr_net_ge_1.5": 95,
+          "fill": 95
         },
         "GB0": {
-          "breakout_events": 294,
-          "retest_in_6_bars": 122,
-          "legal_target": 58,
-          "rr_net_ge_1.5": 14,
-          "fill": 14
+          "breakout_events": 449,
+          "retest_in_6_bars": 178,
+          "legal_target": 83,
+          "rr_net_ge_1.5": 17,
+          "fill": 17
         }
       },
       "extra": {
-        "PA0_eng_only": 80,
-        "PA0_pin_only": 50,
-        "PA0_no_target": 24
+        "PA0_eng_only": 133,
+        "PA0_no_target": 38,
+        "PA0_pin_only": 88,
+        "PA0_both": 1
       },
       "info": {
-        "zones": 907,
-        "bars": 2759
+        "zones": 1567,
+        "bars": 4324
       },
-      "years": 9.6,
+      "years": 15.61,
       "fills_dedup": {
-        "PA0": 25,
-        "GR0": 47,
-        "GB0": 11
+        "PA0": 39,
+        "GR0": 68,
+        "GB0": 14
       },
       "per_year": {
-        "PA0": 2.6,
-        "GR0": 4.89,
-        "GB0": 1.15
+        "PA0": 2.5,
+        "GR0": 4.36,
+        "GB0": 0.9
       }
     },
     "AUDUSD": {
       "funnel": {
         "PA0": {
-          "bars": 2505,
-          "touch_intact_zone": 1202,
-          "pattern": 166,
-          "legal_target": 140,
-          "rr_net_ge_1.5": 40,
-          "order": 40,
-          "fill_in_3_bars": 33
+          "bars": 4070,
+          "touch_intact_zone": 1933,
+          "pattern": 274,
+          "legal_target": 239,
+          "rr_net_ge_1.5": 61,
+          "order": 61,
+          "fill_in_3_bars": 53
         },
         "GR0": {
-          "bars": 2505,
-          "touch_intact_zone": 1202,
-          "guard_close": 365,
-          "legal_target": 315,
-          "rr_net_ge_1.5": 72,
-          "fill": 72
+          "bars": 4070,
+          "touch_intact_zone": 1933,
+          "guard_close": 580,
+          "legal_target": 515,
+          "rr_net_ge_1.5": 118,
+          "fill": 118
         },
         "GB0": {
-          "breakout_events": 303,
-          "retest_in_6_bars": 144,
-          "legal_target": 78,
-          "rr_net_ge_1.5": 24,
-          "fill": 24
+          "breakout_events": 492,
+          "retest_in_6_bars": 226,
+          "legal_target": 124,
+          "rr_net_ge_1.5": 29,
+          "fill": 29
         }
       },
       "extra": {
-        "PA0_eng_only": 107,
-        "PA0_pin_only": 58,
-        "PA0_no_target": 26,
+        "PA0_pin_only": 103,
+        "PA0_eng_only": 170,
+        "PA0_no_target": 35,
         "PA0_both": 1
       },
       "info": {
-        "zones": 1224,
-        "bars": 2759
+        "zones": 1853,
+        "bars": 4324
       },
-      "years": 9.6,
+      "years": 15.61,
       "fills_dedup": {
-        "PA0": 29,
-        "GR0": 53,
-        "GB0": 20
+        "PA0": 46,
+        "GR0": 88,
+        "GB0": 24
       },
       "per_year": {
-        "PA0": 3.02,
-        "GR0": 5.52,
-        "GB0": 2.08
+        "PA0": 2.95,
+        "GR0": 5.64,
+        "GB0": 1.54
       }
     },
     "EURGBP": {
       "funnel": {
         "PA0": {
-          "bars": 2505,
-          "touch_intact_zone": 1381,
-          "pattern": 159,
-          "legal_target": 148,
-          "rr_net_ge_1.5": 25,
-          "order": 25,
-          "fill_in_3_bars": 18
+          "bars": 3809,
+          "touch_intact_zone": 1893,
+          "pattern": 232,
+          "legal_target": 213,
+          "rr_net_ge_1.5": 37,
+          "order": 37,
+          "fill_in_3_bars": 28
         },
         "GR0": {
-          "bars": 2505,
-          "touch_intact_zone": 1381,
-          "guard_close": 395,
-          "legal_target": 357,
-          "rr_net_ge_1.5": 71,
-          "fill": 71
+          "bars": 3809,
+          "touch_intact_zone": 1893,
+          "guard_close": 539,
+          "legal_target": 484,
+          "rr_net_ge_1.5": 104,
+          "fill": 104
         },
         "GB0": {
-          "breakout_events": 347,
-          "retest_in_6_bars": 162,
-          "legal_target": 93,
-          "rr_net_ge_1.5": 11,
-          "fill": 11
+          "breakout_events": 487,
+          "retest_in_6_bars": 236,
+          "legal_target": 132,
+          "rr_net_ge_1.5": 18,
+          "fill": 18
         }
       },
       "extra": {
-        "PA0_pin_only": 51,
-        "PA0_eng_only": 107,
-        "PA0_no_target": 11,
-        "PA0_both": 1
+        "PA0_pin_only": 81,
+        "PA0_eng_only": 149,
+        "PA0_no_target": 19,
+        "PA0_both": 2
       },
       "info": {
-        "zones": 1388,
-        "bars": 2759
+        "zones": 1881,
+        "bars": 4063
       },
-      "years": 9.6,
+      "years": 15.61,
       "fills_dedup": {
-        "PA0": 17,
-        "GR0": 58,
-        "GB0": 9
+        "PA0": 26,
+        "GR0": 84,
+        "GB0": 16
       },
       "per_year": {
-        "PA0": 1.77,
-        "GR0": 6.04,
-        "GB0": 0.94
+        "PA0": 1.67,
+        "GR0": 5.38,
+        "GB0": 1.03
       }
     },
     "XAUUSD": {
       "funnel": {
         "PA0": {
-          "bars": 2492,
-          "touch_intact_zone": 939,
-          "pattern": 122,
-          "legal_target": 110,
-          "rr_net_ge_1.5": 24,
-          "order": 24,
-          "fill_in_3_bars": 20
+          "bars": 3791,
+          "touch_intact_zone": 1529,
+          "pattern": 197,
+          "legal_target": 176,
+          "rr_net_ge_1.5": 42,
+          "order": 42,
+          "fill_in_3_bars": 36
         },
         "GR0": {
-          "bars": 2492,
-          "touch_intact_zone": 939,
-          "guard_close": 276,
-          "legal_target": 242,
-          "rr_net_ge_1.5": 75,
-          "fill": 75
+          "bars": 3791,
+          "touch_intact_zone": 1529,
+          "guard_close": 422,
+          "legal_target": 361,
+          "rr_net_ge_1.5": 108,
+          "fill": 108
         },
         "GB0": {
-          "breakout_events": 241,
-          "retest_in_6_bars": 109,
-          "legal_target": 49,
-          "rr_net_ge_1.5": 12,
-          "fill": 12
+          "breakout_events": 376,
+          "retest_in_6_bars": 164,
+          "legal_target": 79,
+          "rr_net_ge_1.5": 16,
+          "fill": 16
         }
       },
       "extra": {
-        "PA0_pin_only": 54,
-        "PA0_no_target": 12,
-        "PA0_eng_only": 68
+        "PA0_pin_only": 83,
+        "PA0_eng_only": 114,
+        "PA0_no_target": 21
       },
       "info": {
-        "zones": 910,
-        "bars": 2746
+        "zones": 1352,
+        "bars": 4045
       },
-      "years": 9.6,
+      "years": 14.6,
       "fills_dedup": {
-        "PA0": 19,
-        "GR0": 56,
-        "GB0": 11
+        "PA0": 31,
+        "GR0": 82,
+        "GB0": 15
       },
       "per_year": {
-        "PA0": 1.98,
-        "GR0": 5.83,
-        "GB0": 1.15
+        "PA0": 2.12,
+        "GR0": 5.62,
+        "GB0": 1.03
       }
     },
     "510300": {
@@ -398,36 +399,36 @@
       "funnel": {
         "PA0": {
           "bars": 1478,
-          "touch_intact_zone": 573,
-          "pattern": 68,
+          "touch_intact_zone": 567,
+          "pattern": 65,
           "legal_target": 58,
-          "rr_net_ge_1.5": 11,
-          "order": 11,
+          "rr_net_ge_1.5": 10,
+          "order": 10,
           "fill_in_3_bars": 9
         },
         "GR0": {
           "bars": 1478,
-          "touch_intact_zone": 573,
-          "guard_close": 154,
-          "legal_target": 125,
-          "rr_net_ge_1.5": 36,
-          "fill": 36
+          "touch_intact_zone": 567,
+          "guard_close": 155,
+          "legal_target": 122,
+          "rr_net_ge_1.5": 35,
+          "fill": 35
         },
         "GB0": {
-          "breakout_events": 162,
+          "breakout_events": 165,
           "retest_in_6_bars": 78,
-          "legal_target": 46,
+          "legal_target": 42,
           "rr_net_ge_1.5": 8,
           "fill": 8
         }
       },
       "extra": {
-        "PA0_eng_only": 38,
-        "PA0_no_target": 10,
-        "PA0_pin_only": 30
+        "PA0_eng_only": 37,
+        "PA0_no_target": 7,
+        "PA0_pin_only": 28
       },
       "info": {
-        "zones": 548,
+        "zones": 556,
         "bars": 1732
       },
       "years": 6.1,
@@ -446,46 +447,46 @@
       "funnel": {
         "PA0": {
           "bars": 2958,
-          "touch_intact_zone": 594,
+          "touch_intact_zone": 587,
           "pattern": 55,
-          "legal_target": 39,
-          "rr_net_ge_1.5": 23,
-          "order": 23,
-          "fill_in_3_bars": 17
+          "legal_target": 40,
+          "rr_net_ge_1.5": 17,
+          "order": 17,
+          "fill_in_3_bars": 14
         },
         "GR0": {
           "bars": 2958,
-          "touch_intact_zone": 594,
-          "guard_close": 123,
-          "legal_target": 76,
+          "touch_intact_zone": 587,
+          "guard_close": 124,
+          "legal_target": 78,
           "rr_net_ge_1.5": 31,
           "fill": 31
         },
         "GB0": {
-          "breakout_events": 242,
-          "retest_in_6_bars": 40,
-          "legal_target": 12,
+          "breakout_events": 234,
+          "retest_in_6_bars": 37,
+          "legal_target": 11,
           "rr_net_ge_1.5": 3,
           "fill": 3
         }
       },
       "extra": {
-        "PA0_eng_only": 19,
-        "PA0_pin_only": 36,
-        "PA0_no_target": 16
+        "PA0_eng_only": 18,
+        "PA0_pin_only": 37,
+        "PA0_no_target": 15
       },
       "info": {
-        "zones": 873,
+        "zones": 871,
         "bars": 3212
       },
       "years": 12.17,
       "fills_dedup": {
-        "PA0": 17,
+        "PA0": 13,
         "GR0": 28,
         "GB0": 3
       },
       "per_year": {
-        "PA0": 1.4,
+        "PA0": 1.07,
         "GR0": 2.3,
         "GB0": 0.25
       }
@@ -494,125 +495,125 @@
   "summary": {
     "PA0": {
       "all": {
-        "N": 173,
-        "clusters": 131,
-        "N_eff": 131,
-        "N_eff_A": 131,
-        "N_eff_B": 157.8
+        "N": 250,
+        "clusters": 176,
+        "N_eff": 176,
+        "N_eff_A": 176,
+        "N_eff_B": 222.0
       },
       "train": {
-        "N": 70,
-        "clusters": 52,
-        "N_eff": 52,
-        "N_eff_A": 52,
-        "N_eff_B": 63.4
+        "N": 135,
+        "clusters": 86,
+        "N_eff": 86,
+        "N_eff_A": 86,
+        "N_eff_B": 115.3
       },
       "valid": {
-        "N": 55,
-        "clusters": 45,
-        "N_eff": 45,
-        "N_eff_A": 45,
-        "N_eff_B": 51.6
+        "N": 59,
+        "clusters": 49,
+        "N_eff": 49,
+        "N_eff_A": 49,
+        "N_eff_B": 55.6
       },
       "oos": {
-        "N": 48,
-        "clusters": 34,
-        "N_eff": 34,
-        "N_eff_A": 34,
-        "N_eff_B": 42.7
+        "N": 56,
+        "clusters": 41,
+        "N_eff": 41,
+        "N_eff_A": 41,
+        "N_eff_B": 50.5
       },
-      "verdict": "MARGINAL (between floor and ideal targets)"
+      "verdict": "FEASIBLE (meets ideal targets)"
     },
     "GR0": {
       "all": {
-        "N": 522,
-        "clusters": 271,
-        "N_eff": 271,
-        "N_eff_A": 271,
-        "N_eff_B": 408.5
+        "N": 693,
+        "clusters": 348,
+        "N_eff": 348,
+        "N_eff_A": 348,
+        "N_eff_B": 534.1
       },
       "train": {
-        "N": 217,
-        "clusters": 114,
-        "N_eff": 114,
-        "N_eff_A": 114,
-        "N_eff_B": 170.7
+        "N": 360,
+        "clusters": 172,
+        "N_eff": 172,
+        "N_eff_A": 172,
+        "N_eff_B": 271.1
       },
       "valid": {
-        "N": 152,
+        "N": 160,
+        "clusters": 91,
+        "N_eff": 91,
+        "N_eff_A": 91,
+        "N_eff_B": 130.3
+      },
+      "oos": {
+        "N": 173,
         "clusters": 85,
         "N_eff": 85,
         "N_eff_A": 85,
-        "N_eff_B": 122.9
-      },
-      "oos": {
-        "N": 153,
-        "clusters": 73,
-        "N_eff": 73,
-        "N_eff_A": 73,
-        "N_eff_B": 115.1
+        "N_eff_B": 132.0
       },
       "verdict": "FEASIBLE (meets ideal targets)"
     },
     "GB0": {
       "all": {
-        "N": 101,
-        "clusters": 84,
-        "N_eff": 84,
-        "N_eff_A": 84,
-        "N_eff_B": 95.2
+        "N": 131,
+        "clusters": 106,
+        "N_eff": 106,
+        "N_eff_A": 106,
+        "N_eff_B": 122.3
       },
       "train": {
-        "N": 31,
-        "clusters": 26,
-        "N_eff": 26,
-        "N_eff_A": 26,
-        "N_eff_B": 29.3
+        "N": 59,
+        "clusters": 46,
+        "N_eff": 46,
+        "N_eff_A": 46,
+        "N_eff_B": 54.4
       },
       "valid": {
-        "N": 41,
-        "clusters": 34,
-        "N_eff": 34,
-        "N_eff_A": 34,
-        "N_eff_B": 38.6
+        "N": 39,
+        "clusters": 32,
+        "N_eff": 32,
+        "N_eff_A": 32,
+        "N_eff_B": 36.6
       },
       "oos": {
-        "N": 29,
-        "clusters": 24,
-        "N_eff": 24,
-        "N_eff_A": 24,
-        "N_eff_B": 27.3
+        "N": 33,
+        "clusters": 28,
+        "N_eff": 28,
+        "N_eff_A": 28,
+        "N_eff_B": 31.3
       },
-      "verdict": "INSUFFICIENT (below floor; max grade INCONCLUSIVE)"
+      "verdict": "MARGINAL (between floor and ideal targets)"
     },
     "OR": {
       "all": {
-        "N": 698,
-        "clusters": 318,
-        "N_eff": 318,
-        "N_eff_A": 318,
-        "N_eff_B": 513.8
+        "N": 935,
+        "clusters": 403,
+        "N_eff": 403,
+        "N_eff_A": 403,
+        "N_eff_B": 669.8
       },
       "train": {
-        "N": 275,
-        "clusters": 134,
-        "N_eff": 134,
-        "N_eff_A": 134,
-        "N_eff_B": 209.0
+        "N": 476,
+        "clusters": 196,
+        "N_eff": 196,
+        "N_eff_A": 196,
+        "N_eff_B": 333.2
       },
       "valid": {
-        "N": 224,
-        "clusters": 103,
-        "N_eff": 103,
-        "N_eff_A": 103,
-        "N_eff_B": 165.6
+        "N": 231,
+        "clusters": 111,
+        "N_eff": 111,
+        "N_eff_A": 111,
+        "N_eff_B": 174.4
       },
       "oos": {
-        "N": 199,
-        "clusters": 83,
-        "N_eff": 83,
-        "N_eff_A": 83,
-        "N_eff_B": 140.2
+        "N": 228,
+        "clusters": 96,
+        "N_eff": 96,
+        "N_eff_A": 96,
+        "N_eff_B": 161.4
       },
       "verdict": "FEASIBLE (meets ideal targets)"
     }
@@ -620,47 +621,47 @@
   "strict": {
     "PA0": {
       "totals": {
-        "bars": 25945,
-        "touch_intact_zone": 9851,
-        "pattern": 1144,
-        "legal_target": 971,
-        "rr_net_ge_1.5": 234,
-        "order": 234,
-        "fill_in_3_bars": 192
+        "bars": 34808,
+        "touch_intact_zone": 13578,
+        "pattern": 1652,
+        "legal_target": 1425,
+        "rr_net_ge_1.5": 327,
+        "order": 327,
+        "fill_in_3_bars": 281
       },
       "strictest_step": [
         "touch_intact_zone",
         "pattern",
-        0.1161
+        0.1217
       ]
     },
     "GR0": {
       "totals": {
-        "bars": 25945,
-        "touch_intact_zone": 9851,
-        "guard_close": 2814,
-        "legal_target": 2389,
-        "rr_net_ge_1.5": 674,
-        "fill": 674
+        "bars": 34808,
+        "touch_intact_zone": 13578,
+        "guard_close": 3868,
+        "legal_target": 3303,
+        "rr_net_ge_1.5": 904,
+        "fill": 904
       },
       "strictest_step": [
         "legal_target",
         "rr_net_ge_1.5",
-        0.2821
+        0.2737
       ]
     },
     "GB0": {
       "totals": {
-        "breakout_events": 2830,
-        "retest_in_6_bars": 1125,
-        "legal_target": 588,
-        "rr_net_ge_1.5": 116,
-        "fill": 116
+        "breakout_events": 3786,
+        "retest_in_6_bars": 1547,
+        "legal_target": 811,
+        "rr_net_ge_1.5": 147,
+        "fill": 147
       },
       "strictest_step": [
         "legal_target",
         "rr_net_ge_1.5",
-        0.1973
+        0.1813
       ]
     }
   }

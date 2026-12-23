@@ -2,31 +2,31 @@
   "manifest": {
     "snapshot_id": "snap-2026-07-31",
     "cutoff": "2026-07-31",
-    "built_at_utc": "2026-12-23T02:57:14.476384+00:00",
+    "built_at_utc": "2026-12-23T03:10:09.403260+00:00",
     "hashes": {
       "EURUSD": {
-        "sha256": "bf796593874a9c54347284de206b381fd39b30dfa9078108f7376cd90712f39f",
-        "bars": 2759
+        "sha256": "da9c83905e289ea38c3bde8b606ca1311aabfb2e874d18cd4766d763e0613832",
+        "bars": 4324
       },
       "GBPUSD": {
-        "sha256": "5a922b469e39286ddcff879ecf18d57f05fe4533ebe03013c43ab852e44e64cf",
-        "bars": 2759
+        "sha256": "52f512903ceeff758552a91101b452263a6af9756e31668e91d68832358886b6",
+        "bars": 4324
       },
       "USDJPY": {
-        "sha256": "76a5fa6d9debe3878555e7e9fd6be9331ab9d5d964f9eebec0a560895ca946fd",
-        "bars": 2759
+        "sha256": "7b6a3b42b68b85d2b068c9406961edf26c0f2c2023f04b936102698b1558e84c",
+        "bars": 4324
       },
       "AUDUSD": {
-        "sha256": "582c78cec7cf9f74e2e2eca1d6c0d5e1d797c268b2da3c9289dcb50d1ec01c54",
-        "bars": 2759
+        "sha256": "a52d0fc87d06203f9db30eae9b0d9dd87bad1294b7dac24bcb8937e17d33e22d",
+        "bars": 4324
       },
       "EURGBP": {
-        "sha256": "fc324971a1219e3896696ec2dd260308875002869564889c2f7e216466f1af15",
-        "bars": 2759
+        "sha256": "59b43461fd6ccfc82dcdc0963530c4ee85766f6fd1b5a0885f28ddbbf63213be",
+        "bars": 4063
       },
       "XAUUSD": {
-        "sha256": "97965b72522cbcb67cc70aa38944e24af45138aaa539cc5cebac475a3015ce53",
-        "bars": 2746
+        "sha256": "782491424f96b91ebd4e78555d384bef794edb920cf4c62ecb779030b5c948f1",
+        "bars": 4045
       },
       "510300": {
         "sha256": "02cc63bd4056ac27460ba4850dc3a5bc12eabd6867e0f5fa03b5464db6f34382",
@@ -52,15 +52,15 @@
       "name": "EUR/USD",
       "official_name": null,
       "cls": "FX",
-      "bars": 2759,
+      "bars": 4324,
       "holdout_bars": 86,
-      "first": "2016-01-04",
+      "first": "2010-01-01",
       "last": "2026-07-31",
       "invalid": 0,
       "dup": 0,
       "gaps_over_4d": 0,
       "gap_examples_over_10d": [],
-      "coverage_vs_weekdays": 0.9996,
+      "coverage_vs_weekdays": 0.9995,
       "avg_turnover_20d_cny": null,
       "grade": "A",
       "info": {}
@@ -70,15 +70,15 @@
       "name": "GBP/USD",
       "official_name": null,
       "cls": "FX",
-      "bars": 2759,
+      "bars": 4324,
       "holdout_bars": 86,
-      "first": "2016-01-04",
+      "first": "2010-01-01",
       "last": "2026-07-31",
       "invalid": 0,
       "dup": 0,
       "gaps_over_4d": 0,
       "gap_examples_over_10d": [],
-      "coverage_vs_weekdays": 0.9996,
+      "coverage_vs_weekdays": 0.9995,
       "avg_turnover_20d_cny": null,
       "grade": "A",
       "info": {}
@@ -88,15 +88,15 @@
       "name": "USD/JPY",
       "official_name": null,
       "cls": "FX",
-      "bars": 2759,
+      "bars": 4324,
       "holdout_bars": 86,
-      "first": "2016-01-04",
+      "first": "2010-01-01",
       "last": "2026-07-31",
       "invalid": 0,
       "dup": 0,
       "gaps_over_4d": 0,
       "gap_examples_over_10d": [],
-      "coverage_vs_weekdays": 0.9996,
+      "coverage_vs_weekdays": 0.9995,
       "avg_turnover_20d_cny": null,
       "grade": "A",
       "info": {}
@@ -106,15 +106,15 @@
       "name": "AUD/USD",
       "official_name": null,
       "cls": "FX",
-      "bars": 2759,
+      "bars": 4324,
       "holdout_bars": 86,
-      "first": "2016-01-04",
+      "first": "2010-01-01",
       "last": "2026-07-31",
       "invalid": 0,
       "dup": 0,
       "gaps_over_4d": 0,
       "gap_examples_over_10d": [],
-      "coverage_vs_weekdays": 0.9996,
+      "coverage_vs_weekdays": 0.9995,
       "avg_turnover_20d_cny": null,
       "grade": "A",
       "info": {}
@@ -124,15 +124,21 @@
       "name": "EUR/GBP",
       "official_name": null,
       "cls": "FX",
-      "bars": 2759,
+      "bars": 4063,
       "holdout_bars": 86,
-      "first": "2016-01-04",
+      "first": "2010-01-01",
       "last": "2026-07-31",
       "invalid": 0,
       "dup": 0,
-      "gaps_over_4d": 0,
-      "gap_examples_over_10d": [],
-      "coverage_vs_weekdays": 0.9996,
+      "gaps_over_4d": 1,
+      "gap_examples_over_10d": [
+        [
+          "2012-12-31",
+          "2014-01-01",
+          366
+        ]
+      ],
+      "coverage_vs_weekdays": 0.9392,
       "avg_turnover_20d_cny": null,
       "grade": "A",
       "info": {}
@@ -142,15 +148,15 @@
       "name": "XAU/USD",
       "official_name": null,
       "cls": "METAL",
-      "bars": 2746,
+      "bars": 4045,
       "holdout_bars": 86,
-      "first": "2016-01-04",
+      "first": "2011-01-03",
       "last": "2026-07-31",
       "invalid": 0,
       "dup": 0,
       "gaps_over_4d": 0,
       "gap_examples_over_10d": [],
-      "coverage_vs_weekdays": 0.9949,
+      "coverage_vs_weekdays": 0.9951,
       "avg_turnover_20d_cny": null,
       "grade": "A",
       "info": {}
