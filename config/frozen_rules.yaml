@@ -1,0 +1,55 @@
+# FROZEN RULES for the one-shot out-of-sample (OOS) test. Frozen at 2026-12-23T08:47:27.766819+00:00 (UTC).
+# Any change to the files listed under code_sha256 after this commit invalidates the OOS test.
+# The OOS segment and the post-cutoff holdout were never loaded by any earlier run
+# (the sealed run truncates data at valid_end; see results/bt/bt_sealed.json, blob ff823112bffd4f131211e4aa6887bb5aa6797f20).
+freeze:
+  frozen_at_utc: "2026-12-23T08:47:27.766819+00:00"
+  repo_head_before_freeze_commit: 4fa376919f79f337c2622ad17f774acbbf8ba744
+  sealed_report_blob_sha: ff823112bffd4f131211e4aa6887bb5aa6797f20
+  oos_runs_allowed: 1
+code_sha256:
+  scripts/bt_engine.py: 80bf2690c0eb69e59f704fac9baeef28fc06f283498c74b7b48b156adb2ebac0
+  scripts/bt_run.py: 300a3893d42cea1ff3326e1645aa0469252a1ff853c443193fd7a5165c235288
+  scripts/p05_count.py: 5762d80bc3cfe95778301a09fa34a0eca92a5787b3e85af6417a989d355437fb
+  scripts/build_dataset.py: 220c4eade1b57714f78fde96f26bd0ff2869011f530076d4ce9ca60f9f164de8
+  config/hypotheses.yaml: e60373397410cff0bfda67ecef79497e815684d3d911791957034ffe76eb913d
+  config/frozen_targets.yaml: 74600952931e67f05c148e8fde2fde3774d56a6c5fe654283d2d274f255e1650
+
+models_tested:
+  PA0: standard Pinbar/engulfing at an INTACT execution-timeframe zone, breakout stop order (3 bars)
+  PA0_strict3: PA0 + three strictly monotone closes into the signal
+  GR0: guard close at an INTACT zone, next-open entry
+  GR0_halfbar: GR0 with P-bar / half-bar confirmation (3 bars)
+  GR0_adx25: GR0 with ADX veto (ADX14>=25 and rising, trade only with +DI/-DI dominance)
+  GB0: breakout close >= edge + max(tick,0.1ATR20), retest within 6 bars, next-open entry
+  OR: PA0 or GR0 or GB0, one open position per instrument, fixed priority order PA0, GR0, GB0
+  baselines: Z01 (same patterns, no zone, target = median PA0 plan RR per series), SIMPLE (bar closing back at the zone), RANDOM (1000 matched sims)
+parameters:
+  warmup_bars: 250
+  swing_confirmation: 2 left / 2 right
+  zone: pair of swing points, gap>=5 bars, distance<=0.5ATR20, buffer 0.1ATR20, width<=1ATR20, window 120 bars
+  breakout_buffer: max(tick, 0.10ATR20)
+  invalid_buffer: 0.50ATR20
+  stop_buffer: max(tick, 0.10ATR20)
+  target_buffer: max(tick, 0.05ATR20)
+  target_search: nearest opposite zone within 4ATR20
+  min_net_rr: 1.5
+  max_hold_bars: 20
+  costs: FX majors 2 pips, EURGBP 4 pips, gold 0.05%, ETF 0.10% (round trip, trial assumptions)
+  execution: conservative same-bar path (stop first); gaps fill at open; ETF long-only and T+1; one position at a time
+  split: train 60% / valid 20% / OOS 20% by calendar (d0=2010-01-01, train_end 2019-12-13, valid_end 2023-04-07)
+  series_gap_split_days: 15
+statistics:
+  hypotheses: H1-H5 as in config/hypotheses.yaml
+  bootstrap: block length 10 trades, 2000 resamples, one-sided
+  random_baseline: 1000 simulations, same year/direction/risk distance/target distance
+  correction: Holm, alpha 0.05
+  H5_noninferiority_margin_R: 0.05
+  H5_best_single: highest OOS mean among PA0, GR0, GB0 (conservative)
+known_limitations:
+  - ETF fills are simulated on adjusted prices (approximation of the raw price scale)
+  - ETF minimum commission and real spreads are not modelled
+  - EURGBP has no data for 2013 (series split into two segments)
+  - 510300 adjusted series has 3 anomalous days in 2015 (unresolved)
+  - one-timeframe (D1) only; W1/MN zone stars and H4 are not part of the frozen models
+  - zone-touch is a weak filter (about 42% of bars touch an intact zone)
