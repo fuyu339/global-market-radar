@@ -142,7 +142,7 @@ def sina_qfq(secid):
         return None
     try:
         j = json.loads(text[text.index("{"):text.rindex("}") + 1])
-        recs = sorted((r["d"], float(r["s"])) for r in j["data"])
+        recs = sorted((r["d"], float(r["s"]), float(r.get("u", 0) or 0)) for r in j["data"])
         return recs
     except Exception as e:
         print("sina parse failed:", str(e)[:80], flush=True)
@@ -177,26 +177,21 @@ def load_etf(secid, now_utc):
     else:
         return None, None, {"error": "no unadjusted source available"}
     sina = sina_qfq(secid)
-    sina_adj = None
     if sina:
-        ds_ = [d for d, _ in sina]
+        info["sina_factor_records"] = [[d, s_, u_] for d, s_, u_ in sina]
+    dividend_free = bool(sina) and all(abs(u_) == 0 for _, _, u_ in sina)
+    if adj:
+        info["adjusted_source"] = "eastmoney_qfq (cache)"
+    elif sina and dividend_free:
+        ds_ = [d for d, _, _ in sina]
+
         def fac(dstr):
             i = bisect.bisect_right(ds_, dstr) - 1
             return sina[max(i, 0)][1]
-        sina_adj = {d: tuple(v * fac(d) for v in (u[0], u[1], u[2], u[3])) for d, u in unadj.items()}
-        info["sina_factor_records"] = [[d, s_] for d, s_ in sina]
-        if adj:
-            common_ = sorted(set(adj) & set(sina_adj))
-            diffs = [abs(sina_adj[d][3] / adj[d][3] - 1) for d in common_ if adj[d][3]]
-            info["adj_xcheck_vs_eastmoney"] = {
-                "common": len(common_),
-                "max_rel_diff_close": round(max(diffs), 5) if diffs else None,
-                "share_within_0.3pct": round(sum(1 for x in diffs if x <= 0.003) / len(diffs), 4) if diffs else None}
-    if sina_adj:
-        adj = {d: v for d, v in sina_adj.items()}
-        info["adjusted_source"] = "sina qfq factors x unadjusted (derived)"
+        adj = {d: tuple(v / fac(d) for v in u[:4]) for d, u in unadj.items()}
+        info["adjusted_source"] = "sina split factors (raw / s, dividend-free)"
     else:
-        info["adjusted_source"] = "eastmoney_qfq (cache)" if adj else "MISSING (structure uses unadjusted)"
+        info["adjusted_source"] = "MISSING (structure uses unadjusted)"
     if raw0 and tx:
         common = sorted(set(raw0) & set(tx))
         match, ratios, bad = 0, [], []
