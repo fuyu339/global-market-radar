@@ -2,7 +2,7 @@
   "manifest": {
     "snapshot_id": "snap-2026-07-31",
     "cutoff": "2026-07-31",
-    "built_at_utc": "2026-12-23T03:10:09.403260+00:00",
+    "built_at_utc": "2026-12-23T08:45:19.168549+00:00",
     "hashes": {
       "EURUSD": {
         "sha256": "da9c83905e289ea38c3bde8b606ca1311aabfb2e874d18cd4766d763e0613832",
@@ -25,8 +25,8 @@
         "bars": 4063
       },
       "XAUUSD": {
-        "sha256": "782491424f96b91ebd4e78555d384bef794edb920cf4c62ecb779030b5c948f1",
-        "bars": 4045
+        "sha256": "3458ae68ddc710be963a15524990550f0fe0a8b96b567f66680296e9a76980ed",
+        "bars": 4306
       },
       "510300": {
         "sha256": "02cc63bd4056ac27460ba4850dc3a5bc12eabd6867e0f5fa03b5464db6f34382",
@@ -140,7 +140,7 @@
       ],
       "coverage_vs_weekdays": 0.9392,
       "avg_turnover_20d_cny": null,
-      "grade": "A",
+      "grade": "B",
       "info": {}
     },
     {
@@ -148,15 +148,15 @@
       "name": "XAU/USD",
       "official_name": null,
       "cls": "METAL",
-      "bars": 4045,
+      "bars": 4306,
       "holdout_bars": 86,
-      "first": "2011-01-03",
+      "first": "2010-01-01",
       "last": "2026-07-31",
       "invalid": 0,
       "dup": 0,
       "gaps_over_4d": 0,
       "gap_examples_over_10d": [],
-      "coverage_vs_weekdays": 0.9951,
+      "coverage_vs_weekdays": 0.9954,
       "avg_turnover_20d_cny": null,
       "grade": "A",
       "info": {}
@@ -361,7 +361,7 @@
       "official_name": null,
       "cls": "ETF",
       "bars": 3554,
-      "holdout_bars": 96,
+      "holdout_bars": 97,
       "first": "2011-12-09",
       "last": "2026-07-31",
       "invalid": 0,
@@ -436,7 +436,7 @@
             -0.1628
           ]
         ],
-        "dropped_incomplete_bars": 1,
+        "dropped_incomplete_bars": 0,
         "bars_without_adjusted_value": 0
       }
     },
@@ -446,7 +446,7 @@
       "official_name": null,
       "cls": "ETF",
       "bars": 1732,
-      "holdout_bars": 96,
+      "holdout_bars": 97,
       "first": "2019-06-12",
       "last": "2026-07-31",
       "invalid": 0,
@@ -531,7 +531,7 @@
             0.1002
           ]
         ],
-        "dropped_incomplete_bars": 1,
+        "dropped_incomplete_bars": 0,
         "bars_without_adjusted_value": 0
       }
     },
@@ -541,7 +541,7 @@
       "official_name": null,
       "cls": "ETF",
       "bars": 3212,
-      "holdout_bars": 96,
+      "holdout_bars": 97,
       "first": "2013-05-15",
       "last": "2026-07-31",
       "invalid": 0,
@@ -621,7 +621,7 @@
             -0.0865
           ]
         ],
-        "dropped_incomplete_bars": 1,
+        "dropped_incomplete_bars": 0,
         "bars_without_adjusted_value": 0
       }
     }
