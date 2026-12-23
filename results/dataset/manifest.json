@@ -2,7 +2,7 @@
   "manifest": {
     "snapshot_id": "snap-2026-07-31",
     "cutoff": "2026-07-31",
-    "built_at_utc": "2026-12-22T21:42:16.844422+00:00",
+    "built_at_utc": "2026-12-23T02:50:50.767183+00:00",
     "hashes": {
       "EURUSD": {
         "sha256": "bf796593874a9c54347284de206b381fd39b30dfa9078108f7376cd90712f39f",
@@ -29,7 +29,7 @@
         "bars": 2746
       },
       "510300": {
-        "sha256": "02cc63bd4056ac27460ba4850dc3a5bc12eabd6867e0f5fa03b5464db6f34382",
+        "sha256": "a5b716f3f5659ff96390e5f1402ddf801e0c5dab1e9c7ffefe42a60733533fd1",
         "bars": 3446
       },
       "159915": {
@@ -37,11 +37,11 @@
         "bars": 3554
       },
       "512480": {
-        "sha256": "74c9e9b69268052805f59701134cff52923d6675f100cc7af5af572c4d2e0764",
+        "sha256": "7cc2172a3b786fbf37a8684f6e4cf69fd1a4b2ad5ec0683699634b75921f851d",
         "bars": 1732
       },
       "513100": {
-        "sha256": "10c482abc73715e4c8df2d422a45393cf06a8ecc6e202f21fda2c36374d5ce25",
+        "sha256": "512f809d27f886b5ea29d41a22a77d1861384bfdf42848db63bb5af7a03bb69e",
         "bars": 3212
       }
     }
@@ -194,7 +194,74 @@
       "grade": "S",
       "info": {
         "unadjusted_source": "eastmoney (cache)",
-        "adjusted_source": "eastmoney_qfq (cache)",
+        "sina_factor_records": [
+          [
+            "1900-01-01",
+            1.0
+          ],
+          [
+            "2012-12-18",
+            1.0
+          ],
+          [
+            "2014-01-21",
+            1.0
+          ],
+          [
+            "2015-01-20",
+            1.0
+          ],
+          [
+            "2016-01-20",
+            1.0
+          ],
+          [
+            "2017-01-23",
+            1.0
+          ],
+          [
+            "2018-01-23",
+            1.0
+          ],
+          [
+            "2019-01-16",
+            1.0
+          ],
+          [
+            "2019-12-11",
+            1.0
+          ],
+          [
+            "2021-01-18",
+            1.0
+          ],
+          [
+            "2022-01-19",
+            1.0
+          ],
+          [
+            "2023-01-16",
+            1.0
+          ],
+          [
+            "2024-01-18",
+            1.0
+          ],
+          [
+            "2025-06-18",
+            1.0
+          ],
+          [
+            "2026-01-19",
+            1.0
+          ]
+        ],
+        "adj_xcheck_vs_eastmoney": {
+          "common": 3542,
+          "max_rel_diff_close": 0.69565,
+          "share_within_0.3pct": 0.0635
+        },
+        "adjusted_source": "sina qfq factors x unadjusted (derived)",
         "xcheck": {
           "common": 3542,
           "match": 3540,
@@ -234,6 +301,40 @@
             ]
           ]
         },
+        "top_jumps_unadjusted": [
+          [
+            0.10005197505197505,
+            "2015-07-08",
+            -0.1001
+          ],
+          [
+            0.09994538503549977,
+            "2015-01-19",
+            -0.0999
+          ],
+          [
+            0.09991336991048216,
+            "2015-07-09",
+            0.0999
+          ]
+        ],
+        "top_jumps_adjusted": [
+          [
+            0.10005197505197505,
+            "2015-07-08",
+            -0.1001
+          ],
+          [
+            0.09994538503549977,
+            "2015-01-19",
+            -0.0999
+          ],
+          [
+            0.09991336991048216,
+            "2015-07-09",
+            0.0999
+          ]
+        ],
         "dropped_incomplete_bars": 0,
         "bars_without_adjusted_value": 0
       }
@@ -274,12 +375,52 @@
       ],
       "coverage_vs_weekdays": null,
       "avg_turnover_20d_cny": null,
-      "grade": "B",
+      "grade": "A",
       "info": {
         "unadjusted_source": "tencent",
-        "adjusted_source": "MISSING (structure uses unadjusted)",
-        "dropped_incomplete_bars": 0,
-        "bars_without_adjusted_value": 3650
+        "sina_factor_records": [
+          [
+            "1900-01-01",
+            1.0
+          ]
+        ],
+        "adjusted_source": "sina qfq factors x unadjusted (derived)",
+        "top_jumps_unadjusted": [
+          [
+            0.19999999999999996,
+            "2024-09-30",
+            0.2
+          ],
+          [
+            0.19982078853046592,
+            "2024-10-08",
+            0.1998
+          ],
+          [
+            0.16280806572068707,
+            "2024-10-09",
+            -0.1628
+          ]
+        ],
+        "top_jumps_adjusted": [
+          [
+            0.19999999999999996,
+            "2024-09-30",
+            0.2
+          ],
+          [
+            0.19982078853046592,
+            "2024-10-08",
+            0.1998
+          ],
+          [
+            0.16280806572068707,
+            "2024-10-09",
+            -0.1628
+          ]
+        ],
+        "dropped_incomplete_bars": 1,
+        "bars_without_adjusted_value": 0
       }
     },
     {
@@ -318,12 +459,60 @@
       ],
       "coverage_vs_weekdays": null,
       "avg_turnover_20d_cny": null,
-      "grade": "B",
+      "grade": "C",
       "info": {
         "unadjusted_source": "tencent",
-        "adjusted_source": "MISSING (structure uses unadjusted)",
-        "dropped_incomplete_bars": 0,
-        "bars_without_adjusted_value": 1828
+        "sina_factor_records": [
+          [
+            "1900-01-01",
+            4.0
+          ],
+          [
+            "2021-03-29",
+            2.0
+          ],
+          [
+            "2026-07-03",
+            1.0
+          ]
+        ],
+        "adjusted_source": "sina qfq factors x unadjusted (derived)",
+        "top_jumps_unadjusted": [
+          [
+            0.5070370370370371,
+            "2026-07-03",
+            -0.507
+          ],
+          [
+            0.48904267589388695,
+            "2021-03-29",
+            -0.489
+          ],
+          [
+            0.10057471264367823,
+            "2026-11-27",
+            0.1006
+          ]
+        ],
+        "top_jumps_adjusted": [
+          [
+            0.7535185185185185,
+            "2026-07-03",
+            -0.7535
+          ],
+          [
+            0.7445213379469435,
+            "2021-03-29",
+            -0.7445
+          ],
+          [
+            0.10057471264367823,
+            "2026-11-27",
+            0.1006
+          ]
+        ],
+        "dropped_incomplete_bars": 1,
+        "bars_without_adjusted_value": 0
       }
     },
     {
@@ -362,12 +551,56 @@
       ],
       "coverage_vs_weekdays": null,
       "avg_turnover_20d_cny": null,
-      "grade": "B",
+      "grade": "C",
       "info": {
         "unadjusted_source": "tencent",
-        "adjusted_source": "MISSING (structure uses unadjusted)",
-        "dropped_incomplete_bars": 0,
-        "bars_without_adjusted_value": 3308
+        "sina_factor_records": [
+          [
+            "1900-01-01",
+            5.0
+          ],
+          [
+            "2022-01-14",
+            1.0
+          ]
+        ],
+        "adjusted_source": "sina qfq factors x unadjusted (derived)",
+        "top_jumps_unadjusted": [
+          [
+            0.8045069337442219,
+            "2022-01-14",
+            -0.8045
+          ],
+          [
+            0.0997876857749469,
+            "2025-04-07",
+            -0.0998
+          ],
+          [
+            0.09923076923076923,
+            "2025-04-10",
+            0.0992
+          ]
+        ],
+        "top_jumps_adjusted": [
+          [
+            0.9609013867488444,
+            "2022-01-14",
+            -0.9609
+          ],
+          [
+            0.0997876857749469,
+            "2025-04-07",
+            -0.0998
+          ],
+          [
+            0.09923076923076923,
+            "2025-04-10",
+            0.0992
+          ]
+        ],
+        "dropped_incomplete_bars": 1,
+        "bars_without_adjusted_value": 0
       }
     }
   ]
