@@ -8,6 +8,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import bisect
 import sqlite3
 import statistics
 import time
@@ -131,6 +132,34 @@ def tencent_unadj(secid):
     return rows
 
 
+def sina_qfq(secid):
+    """Forward-adjustment factor schedule from Sina: sorted [(date, s)]. s(t) = s of the
+    record with the greatest d <= t (validated against Eastmoney qfq where available)."""
+    mk = "sh" if secid.startswith("1.") else "sz"
+    code = secid.split(".")[1]
+    text = get("https://finance.sina.com.cn/realstock/company/%s%s/qfq.js" % (mk, code), tries=3)
+    if not text:
+        return None
+    try:
+        j = json.loads(text[text.index("{"):text.rindex("}") + 1])
+        recs = sorted((r["d"], float(r["s"])) for r in j["data"])
+        return recs
+    except Exception as e:
+        print("sina parse failed:", str(e)[:80], flush=True)
+        return None
+
+
+def jump_stats(rows, key):
+    worst = (0.0, None)
+    top = []
+    for a, b in zip(rows, rows[1:]):
+        if a[key] and b[key]:
+            r = b[key] / a[key] - 1
+            top.append((abs(r), b["date"].isoformat(), round(r, 4)))
+    top.sort(reverse=True)
+    return top[:3]
+
+
 def load_etf(secid, now_utc):
     em0, em1 = read_cached(secid, 0), read_cached(secid, 1)
     tx = tencent_unadj(secid)
@@ -147,7 +176,27 @@ def load_etf(secid, now_utc):
         info["unadjusted_source"] = "tencent"
     else:
         return None, None, {"error": "no unadjusted source available"}
-    info["adjusted_source"] = "eastmoney_qfq (cache)" if adj else "MISSING (structure uses unadjusted)"
+    sina = sina_qfq(secid)
+    sina_adj = None
+    if sina:
+        ds_ = [d for d, _ in sina]
+        def fac(dstr):
+            i = bisect.bisect_right(ds_, dstr) - 1
+            return sina[max(i, 0)][1]
+        sina_adj = {d: tuple(v * fac(d) for v in (u[0], u[1], u[2], u[3])) for d, u in unadj.items()}
+        info["sina_factor_records"] = [[d, s_] for d, s_ in sina]
+        if adj:
+            common_ = sorted(set(adj) & set(sina_adj))
+            diffs = [abs(sina_adj[d][3] / adj[d][3] - 1) for d in common_ if adj[d][3]]
+            info["adj_xcheck_vs_eastmoney"] = {
+                "common": len(common_),
+                "max_rel_diff_close": round(max(diffs), 5) if diffs else None,
+                "share_within_0.3pct": round(sum(1 for x in diffs if x <= 0.003) / len(diffs), 4) if diffs else None}
+    if sina_adj:
+        adj = {d: v for d, v in sina_adj.items()}
+        info["adjusted_source"] = "sina qfq factors x unadjusted (derived)"
+    else:
+        info["adjusted_source"] = "eastmoney_qfq (cache)" if adj else "MISSING (structure uses unadjusted)"
     if raw0 and tx:
         common = sorted(set(raw0) & set(tx))
         match, ratios, bad = 0, [], []
@@ -180,6 +229,8 @@ def load_etf(secid, now_utc):
             ao, ah, al, ac = o, h, l, c
         rows.append({"date": d, "o": o, "h": h, "l": l, "c": c, "v": v, "amt": amt,
                      "ao": ao, "ah": ah, "al": al, "ac": ac})
+    info["top_jumps_unadjusted"] = jump_stats(rows, "c")
+    info["top_jumps_adjusted"] = jump_stats(rows, "ac")
     info["dropped_incomplete_bars"] = dropped_incomplete
     info["bars_without_adjusted_value"] = no_adj
     return name, rows, info
@@ -267,6 +318,10 @@ def main():
             notes.append("independent cross-check passed (Tencent vs Eastmoney unadjusted)")
         else:
             notes.append("single source; S needs independent same-definition check (pending)")
+        tj = info.get("top_jumps_adjusted") if isinstance(info, dict) else None
+        if tj and tj[0][0] > 0.25:
+            grade = "C"
+            notes.append("adjusted series still has a >25%% daily jump on %s: possible unhandled split" % tj[0][1])
         if isinstance(info, dict) and str(info.get("adjusted_source", "")).startswith("MISSING"):
             grade = "B" if grade in ("A", "S") else grade
             notes.append("adjusted series missing: structure uses unadjusted prices")
