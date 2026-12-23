@@ -1,0 +1,69 @@
+name: backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "sealed (train+valid only) or oos (one-shot, needs config/frozen_rules.yaml)"
+        required: true
+        default: sealed
+        type: choice
+        options:
+          - sealed
+          - oos
+
+permissions:
+  contents: write
+
+jobs:
+  job:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Restore Dukascopy cache (read only)
+        uses: actions/cache/restore@v4
+        with:
+          path: cache/duka
+          key: duka-cache-restore-only
+          restore-keys: |
+            duka-cache-
+
+      - name: Restore dataset cache
+        uses: actions/cache/restore@v4
+        with:
+          path: cache/data
+          key: data-cache-${{ github.run_id }}
+          restore-keys: |
+            data-cache-
+
+      - name: Build dataset snapshot
+        run: python -u scripts/build_dataset.py
+
+      - name: Run backtest
+        run: python -u scripts/bt_run.py ${{ github.event.inputs.mode }}
+
+      - name: Save dataset cache (always)
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: cache/data
+          key: data-cache-${{ github.run_id }}
+
+      - name: Commit summaries (retry on conflicts)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/dataset results/bt
+          git commit -m "backtest ${{ github.event.inputs.mode }} results" || echo "nothing to commit"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push && break
+            echo "push retry $i"; sleep $((i*8))
+          done
