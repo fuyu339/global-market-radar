@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-23T03:09:34.272245+00:00",
+  "run_at_utc": "2026-12-23T08:44:47.105073+00:00",
   "fetch_status": {
     "cached": 72,
     "404": 6
@@ -413,23 +413,23 @@
     },
     {
       "symbol": "XAUUSD",
-      "bars": 4131,
-      "first": "2011-01-03",
+      "bars": 4392,
+      "first": "2010-01-01",
       "last": "2026-11-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
         "2": 1,
         "4": 18,
-        "5": 783,
+        "5": 835,
         "6": 10
       },
       "weekday_flat_dropped(holidays)": 19,
-      "sunday_merged": 821,
+      "sunday_merged": 873,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 4151,
-      "coverage_vs_weekdays": 0.9952,
+      "expected_weekdays_in_range": 4412,
+      "coverage_vs_weekdays": 0.9955,
       "gaps_over_4d": 0,
       "gap_examples": [],
       "hour_year_months_present": [
@@ -447,25 +447,25 @@
       ],
       "first3": [
         [
-          "2011-01-03",
-          1419.175,
-          1423.774,
-          1412.631,
-          1414.592
+          "2010-01-01",
+          1096.088,
+          1096.34,
+          1095.857,
+          1095.997
         ],
         [
-          "2011-01-04",
-          1414.745,
-          1417.192,
-          1374.672,
-          1384.025
+          "2010-01-04",
+          1096.072,
+          1123.295,
+          1092.987,
+          1120.416
         ],
         [
-          "2011-01-05",
-          1384.003,
-          1384.755,
-          1363.819,
-          1375.515
+          "2010-01-05",
+          1120.853,
+          1127.532,
+          1114.864,
+          1118.253
         ]
       ],
       "last3": [
