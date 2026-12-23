@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-12-22T21:41:35.519562+00:00",
+  "run_at_utc": "2026-12-23T03:09:34.272245+00:00",
   "fetch_status": {
     "cached": 72,
     "404": 6
@@ -7,22 +7,22 @@
   "clean": [
     {
       "symbol": "EURUSD",
-      "bars": 2845,
-      "first": "2016-01-04",
+      "bars": 4410,
+      "first": "2010-01-01",
       "last": "2026-11-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
         "4": 2,
-        "5": 522,
+        "5": 835,
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 568,
+      "sunday_merged": 881,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2846,
-      "coverage_vs_weekdays": 0.9996,
+      "expected_weekdays_in_range": 4412,
+      "coverage_vs_weekdays": 0.9995,
       "gaps_over_4d": 0,
       "gap_examples": [],
       "hour_year_months_present": [
@@ -40,25 +40,25 @@
       ],
       "first3": [
         [
-          "2016-01-04",
-          1.0873,
-          1.09463,
-          1.07812,
-          1.08237
+          "2010-01-01",
+          1.43283,
+          1.43356,
+          1.43181,
+          1.43335
         ],
         [
-          "2016-01-05",
-          1.08239,
-          1.08388,
-          1.07107,
-          1.07502
+          "2010-01-04",
+          1.43295,
+          1.44556,
+          1.42559,
+          1.44244
         ],
         [
-          "2016-01-06",
-          1.07503,
-          1.07993,
-          1.07148,
-          1.07766
+          "2010-01-05",
+          1.44238,
+          1.44834,
+          1.43445,
+          1.43634
         ]
       ],
       "last3": [
@@ -87,22 +87,22 @@
     },
     {
       "symbol": "GBPUSD",
-      "bars": 2845,
-      "first": "2016-01-04",
+      "bars": 4410,
+      "first": "2010-01-01",
       "last": "2026-11-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
         "4": 2,
-        "5": 522,
+        "5": 835,
         "6": 3
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 567,
+      "sunday_merged": 880,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2846,
-      "coverage_vs_weekdays": 0.9996,
+      "expected_weekdays_in_range": 4412,
+      "coverage_vs_weekdays": 0.9995,
       "gaps_over_4d": 0,
       "gap_examples": [],
       "hour_year_months_present": [
@@ -120,25 +120,25 @@
       ],
       "first3": [
         [
-          "2016-01-04",
-          1.47336,
-          1.4816,
-          1.4663,
-          1.47115
+          "2010-01-01",
+          1.61669,
+          1.61696,
+          1.61487,
+          1.61667
         ],
         [
-          "2016-01-05",
-          1.47121,
-          1.47254,
-          1.46381,
-          1.46733
+          "2010-01-04",
+          1.61667,
+          1.62415,
+          1.60575,
+          1.61125
         ],
         [
-          "2016-01-06",
-          1.4673,
-          1.46797,
-          1.4602,
-          1.46275
+          "2010-01-05",
+          1.61125,
+          1.6153,
+          1.5965,
+          1.59885
         ]
       ],
       "last3": [
@@ -167,22 +167,22 @@
     },
     {
       "symbol": "USDJPY",
-      "bars": 2845,
-      "first": "2016-01-04",
+      "bars": 4410,
+      "first": "2010-01-01",
       "last": "2026-11-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
         "4": 2,
-        "5": 522,
+        "5": 835,
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 568,
+      "sunday_merged": 881,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2846,
-      "coverage_vs_weekdays": 0.9996,
+      "expected_weekdays_in_range": 4412,
+      "coverage_vs_weekdays": 0.9995,
       "gaps_over_4d": 0,
       "gap_examples": [],
       "hour_year_months_present": [
@@ -200,25 +200,25 @@
       ],
       "first3": [
         [
-          "2016-01-04",
-          120.188,
-          120.464,
-          118.703,
-          119.469
+          "2010-01-01",
+          93.01,
+          93.02,
+          92.98,
+          93.0
         ],
         [
-          "2016-01-05",
-          119.475,
-          119.694,
-          118.794,
-          119.11
+          "2010-01-04",
+          93.0,
+          93.21,
+          92.185,
+          92.47
         ],
         [
-          "2016-01-06",
-          119.109,
-          119.161,
-          118.251,
-          118.622
+          "2010-01-05",
+          92.47,
+          92.515,
+          91.24,
+          91.55
         ]
       ],
       "last3": [
@@ -247,22 +247,22 @@
     },
     {
       "symbol": "AUDUSD",
-      "bars": 2845,
-      "first": "2016-01-04",
+      "bars": 4410,
+      "first": "2010-01-01",
       "last": "2026-11-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
         "4": 2,
-        "5": 522,
+        "5": 835,
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 568,
+      "sunday_merged": 881,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2846,
-      "coverage_vs_weekdays": 0.9996,
+      "expected_weekdays_in_range": 4412,
+      "coverage_vs_weekdays": 0.9995,
       "gaps_over_4d": 0,
       "gap_examples": [],
       "hour_year_months_present": [
@@ -280,25 +280,25 @@
       ],
       "first3": [
         [
-          "2016-01-04",
-          0.72836,
-          0.73,
-          0.71556,
-          0.71832
+          "2010-01-01",
+          0.89725,
+          0.89745,
+          0.89713,
+          0.89722
         ],
         [
-          "2016-01-05",
-          0.71832,
-          0.72143,
-          0.71319,
-          0.71595
+          "2010-01-04",
+          0.89823,
+          0.91366,
+          0.89379,
+          0.91239
         ],
         [
-          "2016-01-06",
-          0.71594,
-          0.71713,
-          0.70482,
-          0.70785
+          "2010-01-05",
+          0.91246,
+          0.91737,
+          0.90916,
+          0.9115
         ]
       ],
       "last3": [
@@ -327,24 +327,30 @@
     },
     {
       "symbol": "EURGBP",
-      "bars": 2845,
-      "first": "2016-01-04",
+      "bars": 4149,
+      "first": "2010-01-01",
       "last": "2026-11-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
         "4": 2,
-        "5": 522,
+        "5": 783,
         "6": 2
       },
       "weekday_flat_dropped(holidays)": 2,
-      "sunday_merged": 568,
+      "sunday_merged": 829,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2846,
-      "coverage_vs_weekdays": 0.9996,
-      "gaps_over_4d": 0,
-      "gap_examples": [],
+      "expected_weekdays_in_range": 4412,
+      "coverage_vs_weekdays": 0.9404,
+      "gaps_over_4d": 1,
+      "gap_examples": [
+        [
+          "2012-12-31",
+          "2014-01-01",
+          366
+        ]
+      ],
       "hour_year_months_present": [
         0,
         1,
@@ -360,25 +366,25 @@
       ],
       "first3": [
         [
-          "2016-01-04",
-          0.7378,
-          0.74238,
-          0.73463,
-          0.73569
+          "2010-01-01",
+          0.88577,
+          0.88729,
+          0.88535,
+          0.88617
         ],
         [
-          "2016-01-05",
-          0.73569,
-          0.73641,
-          0.73122,
-          0.73254
+          "2010-01-04",
+          0.88623,
+          0.89655,
+          0.88495,
+          0.8951
         ],
         [
-          "2016-01-06",
-          0.73255,
-          0.73788,
-          0.73193,
-          0.73665
+          "2010-01-05",
+          0.89505,
+          0.9015,
+          0.8945,
+          0.8982
         ]
       ],
       "last3": [
@@ -407,22 +413,23 @@
     },
     {
       "symbol": "XAUUSD",
-      "bars": 2832,
-      "first": "2016-01-04",
+      "bars": 4131,
+      "first": "2011-01-03",
       "last": "2026-11-30",
       "invalid_ohlc": 0,
       "dup_dates": 0,
       "flat_dropped_by_weekday(0=Mon)": {
-        "4": 14,
-        "5": 522,
-        "6": 8
+        "2": 1,
+        "4": 18,
+        "5": 783,
+        "6": 10
       },
-      "weekday_flat_dropped(holidays)": 14,
-      "sunday_merged": 562,
+      "weekday_flat_dropped(holidays)": 19,
+      "sunday_merged": 821,
       "sunday_unmerged": 0,
       "nonflat_saturday_bars": 0,
-      "expected_weekdays_in_range": 2846,
-      "coverage_vs_weekdays": 0.9951,
+      "expected_weekdays_in_range": 4151,
+      "coverage_vs_weekdays": 0.9952,
       "gaps_over_4d": 0,
       "gap_examples": [],
       "hour_year_months_present": [
@@ -440,25 +447,25 @@
       ],
       "first3": [
         [
-          "2016-01-04",
-          1062.341,
-          1083.488,
-          1061.729,
-          1072.979
+          "2011-01-03",
+          1419.175,
+          1423.774,
+          1412.631,
+          1414.592
         ],
         [
-          "2016-01-05",
-          1072.99,
-          1082.048,
-          1072.629,
-          1077.632
+          "2011-01-04",
+          1414.745,
+          1417.192,
+          1374.672,
+          1384.025
         ],
         [
-          "2016-01-06",
-          1077.632,
-          1095.18,
-          1074.928,
-          1092.559
+          "2011-01-05",
+          1384.003,
+          1384.755,
+          1363.819,
+          1375.515
         ]
       ],
       "last3": [
