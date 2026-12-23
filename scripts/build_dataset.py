@@ -306,6 +306,10 @@ def main():
         if cls == "ETF" and any(x[2] > 20 for x in big):
             grade = "B"
             notes.append("gap >20 days present, check calendar")
+        big = gaps(dates, 15)
+        if big:
+            grade = "B" if grade in ("A", "S") else grade
+            notes.append("series has gap(s) > 15 days, split into segments in the backtest: %s" % big[:3])
         xc = info.get("xcheck") if isinstance(info, dict) else None
         if xc and xc.get("match_rate", 0) >= 0.99 and xc.get("coverage_vs_eastmoney", 0) >= 0.95 \
                 and grade == "A":
