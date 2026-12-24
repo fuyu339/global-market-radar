@@ -1,0 +1,9 @@
+# Amendment 2 to registry_v2.yaml - committed 2026-12-24T12:08:31.383516+00:00 BEFORE the confirmation run.
+origin: development data (train+valid, <= 2023-04-07) showed W1/MN zones (stars >= 3.5) with edge BELOW the random control and
+        a NEGATIVE confluence increment. These observations came from development data only; they generate hypotheses M3 and M4.
+added_hypotheses:
+  M3: edge of first touches of W1/MN zones (stars >= 3.5) is BELOW the matched random control (continuation through the zone). p = P(control edge <= actual).
+  M4: edge of D1 first touches overlapping W1/MN zones minus edge of those not overlapping is NEGATIVE. p = P(bootstrap diff >= 0).
+family: M1, M2, M3, M4 are corrected together with Holm, alpha 0.05 (4 tests).
+unchanged: definitions of M1 and M2, zones, stars proxy, event outcome, control, K=10.
+interpretation_rule: M3/M4 being supported would show a reaction-REVERSAL tendency, not a tradable edge; any trading rule built on it needs its own registered test on fresh data.
