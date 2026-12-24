@@ -1,0 +1,56 @@
+# REGISTRY v2 - registered BEFORE any weekly/monthly or Attention result was computed.
+# Source of questions: project charter section 14 (20 core questions).
+governance:
+  decided_by: Claude, under the project lead's written delegation ("你来决定问题的解决方向")
+  scope_of_delegation: research direction only. NOT delegated and NOT done: new costs, token/Pages permissions, changes to formal acceptance standards.
+  principle: decisions serve the charter goal; negative results are reported as they are.
+seven_location_types_frozen_names:
+  1: horizontal support/resistance zones
+  2: role-reversal zones (broken support/resistance retested from the other side)
+  3: dynamic support/resistance (trendlines and channels)
+  4: price-density / consolidation zones
+  5: origin zones of strong impulse moves
+  6: Fibonacci confluence zones
+  7: unfilled gaps
+  implemented_so_far: [1]
+  this_round_adds: [1 on weekly and monthly timeframes, with star rating and multi-timeframe confluence]
+data_discipline:
+  consumed: the D1 out-of-sample segment (after 2023-04-07, to 2026-07-31) was used once for the PA0/GR0/GB0 trading test.
+  honesty_note: outcome metrics of the new event studies differ from trade results, but the overall negative trading result is already known, so the OOS segment is only SEMI-independent for the new tests.
+  fresh: bars after 2026-07-31 (holdout) and the six reserved assets [USDCAD, NZDUSD, USDCHF, 510500, 512100, XAGUSD].
+  new_tests_development_on: train+valid only (<= 2023-04-07)
+  new_tests_confirmation: one run on bars after 2023-04-07 including the post-2026-07-31 holdout; requires config/frozen_event_study_v2.yaml first.
+stars_proxy_definition:   # simplified from spec 23.3; the reaction-size clause is omitted
+  zone: pair of same-kind swing points on W1 (swing 2/2) or MN (swing 1/1); distance <= 0.5 ATR, gap >= 5 bars, width <= 1 ATR, window 120 bars of that timeframe
+  tests: number of same-kind confirmed swing points inside the zone at creation (anchors included)
+  3.5: tests >= 2
+  4.0: tests >= 3
+  4.5: a W1 zone and an MN zone of the same kind overlap >= 50% of the narrower width (both active)
+  5.0: as 4.5 and combined tests >= 3
+  usable_from: first D1 bar after the confirming weekly/monthly bar has closed; state uses completed higher-timeframe closes only
+event_definition:
+  unit: first touch of an INTACT zone by a D1 bar; no breakout close beyond the zone edge buffer
+  outcome: next 10 D1 bars from the touch close, ATR20(D1) units; edge = P(+1 ATR first) - P(-1 ATR first); same-bar tie counted adverse
+  control: random D1 bars, same instrument and year, random direction, 1000 simulations
+primary_tests_v2:   # Holm over these, alpha 0.05, one-sided
+  M1: edge of first touches of W1/MN zones with stars >= 3.5 is greater than the matched random control   # charter Q1, Q6
+  M2: edge of D1-zone first touches that overlap an active W1/MN zone (stars >= 3.5) minus edge of D1-zone first touches that do not   # charter Q6
+  M2_method: cluster bootstrap over (correlation group, month), 2000 resamples, p = P(diff <= 0)
+exploratory_v2: [by timeframe, by star level, support vs resistance, asset class, ADX regime, zone width]
+questions_status:
+  Q1: partial (type 1 daily done; type 1 weekly/monthly in this round)
+  Q2-Q4: done as simplified rules (no edge detected)
+  Q5: partial
+  Q6: this round (M1, M2)
+  Q7: done (ADX): no improvement
+  Q8-Q10: not started (need types 2-7 and structure filters)
+  Q11: exploratory only
+  Q12-Q13: not started
+  Q14-Q16: not started (Attention score, A/B lists, TOP ranking not implemented)
+  Q17: not started (needs daily live operation with a lifecycle record)
+  Q18: done for tested rules
+  Q19: partial
+  Q20: done for the three base models; pending for later candidates
+decision_rule_after_this_round:
+  if M1 and M2 are both unsupported: the product is repositioned as an attention/monitoring aid WITHOUT any claim of statistical edge, and further development of rankings is suspended until some location type shows reaction value
+  if either is supported: carry that rule forward to Attention-score and ranking validation
