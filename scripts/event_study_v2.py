@@ -115,7 +115,7 @@ def cluster_boot_diff(A, B, B_=2000, seed=99):
     ds.sort()
     d0 = edge(A) - edge(B)
     return {"diff": d0, "lo": ds[int(0.025 * B_)], "hi": ds[int(0.975 * B_) - 1],
-            "p_le_0": sum(1 for x in ds if x <= 0) / B_}
+            "p_le_0": sum(1 for x in ds if x <= 0) / B_, "p_ge_0": sum(1 for x in ds if x >= 0) / B_}
 
 
 def main(mode):
@@ -172,7 +172,8 @@ def main(mode):
             for metric in ("edge", "dir_acc"):
                 sims = control_sims(evs, metric)
                 a["ctrl_" + metric] = {"mean": sum(sims) / len(sims), "p95": sims[int(0.95 * len(sims)) - 1],
-                                       "p_ctrl_ge_actual": sum(1 for s in sims if s >= a[metric]) / len(sims)}
+                                       "p_ctrl_ge_actual": sum(1 for s in sims if s >= a[metric]) / len(sims),
+                                       "p_ctrl_le_actual": sum(1 for s in sims if s <= a[metric]) / len(sims)}
         return a
     rep = {"mode": mode, "run_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
            "split": {"train_end": b1.isoformat(), "valid_end": b2.isoformat()}, "K": K}
@@ -209,17 +210,19 @@ def main(mode):
     L_ += ["", "## M2 (confluence increment): edge(overlap) - edge(no overlap)", "",
            "n/a" if not m2 else "diff = %s, 95%% CI [%s, %s], p(diff<=0) = %s" % (fm(m2["diff"]), fm(m2["lo"]), fm(m2["hi"]), fm(m2["p_le_0"]))]
     if mode == "confirm":
-        p1 = rep["M1_all_W1_MN_ge3.5"].get("ctrl_edge", {}).get("p_ctrl_ge_actual", 1.0)
-        p2 = m2["p_le_0"] if m2 else 1.0
-        ps = sorted([("M1", p1), ("M2", p2)], key=lambda kv: kv[1])
-        res = {}
-        ok = True
+        ce = rep["M1_all_W1_MN_ge3.5"].get("ctrl_edge", {})
+        P_ = {"M1": ce.get("p_ctrl_ge_actual", 1.0), "M2": m2["p_le_0"] if m2 else 1.0,
+              "M3": ce.get("p_ctrl_le_actual", 1.0), "M4": m2["p_ge_0"] if m2 else 1.0}
+        ps = sorted(P_.items(), key=lambda kv: kv[1])
+        res, ok = {}, True
         for i, (k, p) in enumerate(ps):
-            thr = 0.05 / (2 - i)
+            thr = 0.05 / (len(ps) - i)
             ok = ok and p <= thr
             res[k] = {"p": p, "holm_threshold": thr, "reject_H0": ok}
         rep["holm"] = res
-        L_ += ["", "## Holm (alpha 0.05) over M1, M2", ""] + ["- %s: p=%s threshold=%s reject=%s" % (k, fm(v["p"], 4), fm(v["holm_threshold"], 4), v["reject_H0"]) for k, v in res.items()]
+        L_ += ["", "## Holm (alpha 0.05) over M1-M4", "",
+               "M1: high-timeframe reaction > control; M2: confluence increment > 0; M3: edge BELOW control (continuation through zone); M4: confluence increment < 0.", ""]
+        L_ += ["- %s: p=%s threshold=%s reject=%s" % (k, fm(v["p"], 4), fm(v["holm_threshold"], 4), v["reject_H0"]) for k, v in sorted(res.items())]
         with open("results/event/event_v2_%s.json" % mode, "w", encoding="utf-8") as f:
             json.dump(rep, f, ensure_ascii=False, indent=1, default=str)
     with open("results/event/event_v2_%s.md" % mode, "w", encoding="utf-8") as f:
