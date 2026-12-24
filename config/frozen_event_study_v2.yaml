@@ -1,0 +1,12 @@
+# FROZEN for the one-shot confirmation run of event study v2. Frozen at 2026-12-24T12:08:31.383516+00:00 (UTC).
+# Any change to the files below after this commit invalidates the confirmation run.
+code_sha256:
+  scripts/event_study_v2.py: 83559d8928e00f2f746a85ce8d5b2e92719c94e7b35029a7395ce1afe1f8bbbf
+  scripts/event_study.py: 3660d3104db5b646aeb2bd75040839fb42d2a047f099801595b8fde58d098549
+  scripts/mtf.py: dd46b9fed8de9ebd9c606ab72c7721ef40b31ce6bcf70c3f6ab49d970eefe46f
+  scripts/p05_count.py: 5762d80bc3cfe95778301a09fa34a0eca92a5787b3e85af6417a989d355437fb
+  scripts/bt_engine.py: 80bf2690c0eb69e59f704fac9baeef28fc06f283498c74b7b48b156adb2ebac0
+  scripts/bt_run.py: 300a3893d42cea1ff3326e1645aa0469252a1ff853c443193fd7a5165c235288
+  config/registry_v2.yaml: 782a4325f4bca350a674295e495aa280da5f64339675a15475bfb7df32e908f8
+confirmation_sample: bars after 2023-04-07 up to 2026-07-31 (holdout after 2026-07-31 NOT used)
+runs_allowed: 1
