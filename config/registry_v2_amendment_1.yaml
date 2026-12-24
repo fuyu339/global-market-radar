@@ -1,0 +1,4 @@
+# Amendment 1 to registry_v2.yaml - committed BEFORE any weekly/monthly result was computed.
+change: the v2 confirmation run uses bars after 2023-04-07 up to the research cutoff 2026-07-31 ONLY.
+reason: the post-2026-07-31 holdout is kept untouched for the later Attention/ranking validation stage (stricter than registered).
+effect: confirmation sample is smaller; no other registered definition changes.
