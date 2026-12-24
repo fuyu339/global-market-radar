@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "tests/**"
+      - "scripts/**"
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pytest
+        run: python -m pip install pytest
+      - name: Run tests
+        run: python -m pytest -q tests
