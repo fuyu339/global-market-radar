@@ -1,0 +1,30 @@
+# REGISTRY v3 - location types 2-7 (daily timeframe). Registered BEFORE any result for these types was computed.
+purpose: charter questions Q1 and Q10 (which location types have reaction value)
+common_event_rules:
+  timeframe: D1; ATR20 of the previous bar defines the unit ("ATR")
+  outcome: over the next 10 D1 bars from the touch bar close; edge = P(+1 ATR first) - P(-1 ATR first); same-bar tie counted adverse
+  control: random D1 bars, same instrument and year, random direction, 1000 simulations (identical to registry v2)
+  first_touch: one event per zone/line; at most one event per (instrument, direction, type) every 5 bars
+  no_breakout_close: touch bar must not close beyond the zone edge by max(tick, 0.1 ATR)
+  windows: development = train+valid (<= 2023-04-07); confirmation = bars after 2023-04-07 up to 2026-07-31, ONE run, after freeze
+  holdout_after_2026-07-31: untouched
+types:
+  T2_role_reversal: a D1 zone (as in registry v2) that became INVALID (close beyond 0.5 ATR); within 60 bars after invalidation, first bar that overlaps the zone while the previous close was on the broken side. Broken resistance acts as support (long); broken support acts as resistance (short).
+  T3_trendline: line through two consecutive confirmed swing lows with a higher second low (rising support, long) or two consecutive swing highs with a lower second high (falling resistance, short); gap >= 5 and <= 120 bars; line valid until a close beyond line -/+ 0.5 ATR; touch = bar low <= line + 0.25 ATR (long) with previous close above the line; first touch after the second anchor is confirmed.
+  T4_density: closes of the last 20 completed bars binned at 0.25 ATR; adjacent bins holding >= 6 closes, total width <= 1 ATR form a zone, valid 60 bars, new detections overlapping an active zone are ignored; event = first bar overlapping the zone whose previous close was outside it; long if the previous close was above, short if below.
+  T5_impulse_origin: run of >= 3 consecutive same-direction closes with net displacement >= 1.5 ATR(at the bar before the run); detected on the first bar that breaks the run; zone = range of the bar before the run; usable from the next bar for 60 bars; up-impulse origin = support (long), down-impulse origin = resistance (short); event = first overlap after usable.
+  T6_fibonacci_confluence: NOT a standalone zone. D1 zone first touches (registry v2 D1 events) split by whether any retracement level (38.2, 50, 61.8, 78.6 %) of the latest confirmed swing leg (leg >= 2 ATR) lies within 0.25 ATR of the zone. Test = edge(confluent) - edge(non-confluent) > 0.
+  T7_unfilled_gap: gap >= 0.5 ATR between consecutive bars; zone = the gap range; open until a bar trades through the far edge or 60 bars; gap-up zone acts as support (long), gap-down as resistance (short); event = first bar that overlaps the zone.
+primary_tests_v3:
+  T2: edge of T2 events > control (p = P(control edge >= actual))
+  T3: same for T3
+  T4: same for T4
+  T5: same for T5
+  T7: same for T7
+  T6: cluster bootstrap over (correlation group, month), 2000 resamples, p = P(diff <= 0)
+  family: six tests, Holm, alpha 0.05, one-sided. Reverse-direction (continuation) effects are NOT tested in this family.
+  minimum_sample: a test with N_eff < 30 in the confirmation run is reported as INSUFFICIENT and counts as p = 1.
+not_in_scope: type 1 (done), role of Attention/ranking (suspended by the registry v2 decision rule)
+decision_rule_after_this_round:
+  if no type is supported in confirmation: the finding is "no location type has shown reaction value on D1 in this sample"; ranking and Attention validation stay suspended
+  if a type is supported: only that type is carried to the next registered stage on fresh data (holdout after 2026-07-31 and reserved assets)
