@@ -1,0 +1,50 @@
+name: event-types-v3
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "sealed (train+valid) or confirm (needs config/frozen_event_types_v3.yaml)"
+        required: true
+        default: sealed
+        type: choice
+        options:
+          - sealed
+          - confirm
+
+permissions:
+  contents: write
+
+jobs:
+  job:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Restore dataset cache
+        uses: actions/cache/restore@v4
+        with:
+          path: cache/data
+          key: data-cache-${{ github.run_id }}
+          restore-keys: |
+            data-cache-
+
+      - name: Event study
+        run: python -u scripts/event_types.py ${{ github.event.inputs.mode }}
+
+      - name: Commit summaries (retry on conflicts)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/event
+          git commit -m "event study ${{ github.event.inputs.mode }}" || echo "nothing to commit"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push && break
+            echo "push retry $i"; sleep $((i*8))
+          done
