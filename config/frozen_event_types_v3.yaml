@@ -1,0 +1,14 @@
+# FROZEN for the one-shot confirmation run of registry v3 (location types 2-7). Frozen at 2026-12-25T12:37:56.147716+00:00 (UTC).
+# Development result (train+valid) was read before freezing; no definition was changed after reading it.
+# Any change to the files below after this commit invalidates the confirmation run.
+code_sha256:
+  scripts/event_types.py: de0f1462cebd7e24a1e2acacf54f3fce5596491c2c1e37600a24cc9d807e7bdc
+  scripts/event_study.py: 3660d3104db5b646aeb2bd75040839fb42d2a047f099801595b8fde58d098549
+  scripts/event_study_v2.py: 83559d8928e00f2f746a85ce8d5b2e92719c94e7b35029a7395ce1afe1f8bbbf
+  scripts/p05_count.py: 5762d80bc3cfe95778301a09fa34a0eca92a5787b3e85af6417a989d355437fb
+  scripts/bt_engine.py: 80bf2690c0eb69e59f704fac9baeef28fc06f283498c74b7b48b156adb2ebac0
+  scripts/bt_run.py: 300a3893d42cea1ff3326e1645aa0469252a1ff853c443193fd7a5165c235288
+  config/registry_v3.yaml: 776528d728b71cbcfd95848bed192235a41f279d7e1f79022c70098549554c29
+confirmation_sample: bars after 2023-04-07 up to 2026-07-31 (holdout after 2026-07-31 NOT used)
+holm_family: T2, T3, T4, T5, T6, T7 (six one-sided tests, alpha 0.05; N_eff < 30 counts as p = 1)
+runs_allowed: 1
